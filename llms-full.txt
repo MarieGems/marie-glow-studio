@@ -2378,6 +2378,8 @@ Course or coach
 
 Coaches, course creators and anyone selling knowledge or guidance.
 
+Your Plan
+
 Where people usually leak
 
 #### Not the whole system. Almost always one weak link.
@@ -2415,6 +2417,8 @@ An SEO or Pinterest audit looks closely at one channel. A digital strategy roadm
 **What do I get at the end?**
 
 A customer-journey map of your website, search, Pinterest, email and tools, a written list of where people are dropping off today, and a 90-day plan with priorities, walked through with you.
+
+Your Plan
 
 Start here
 
@@ -2508,6 +2512,8 @@ What to fix first, second and third, with reasoning for the order, so you are ne
 
 A call to go over the plan together, ask questions and make sure the priorities actually match what you are able to take on next.
 
+Your Plan
+
 What you provide
 
 #### View access, and ten minutes of honesty.
@@ -2585,6 +2591,8 @@ Yes. If you book the [Complete Website and Brand Identity package](https://marie
 **Do you only recommend your own services in the plan?**
 
 No. The plan tells you what to fix and in what order. Some priorities may not be something I offer at all, and I will say so plainly rather than stretch the roadmap to fit my own services.
+
+Your Plan
 
 Start here
 
@@ -3274,9 +3282,82 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (114)
+## Blog posts (115)
 
 Index: https://marieglowstudio.com/blog/
+
+### What Replaced Google Business Profile Q&A, and What to Do About It
+
+URL: https://marieglowstudio.com/blog/what-replaced-google-business-profile-q-a-and-what-to-do-about-it
+Topic: SEO and Search Visibility | Published: 2026-12-02
+
+Google discontinued the Business Profile Q&A API on November 3, 2025, and began rolling out Ask Maps, a Gemini-powered feature, on March 12, 2026. BrightLocal reports that Ask Maps replaces the public Questions and Answers section and answers from your profile, reviews and website. Sources differ on whether the section is gone everywhere.
+
+For years the section sat on a business's Google listing, open to anyone. A customer could ask whether you take walk-ins, and a stranger could answer for you. If you went to add a question to your own listing recently and could not find the option, you did not break anything. BrightLocal reports that the feature has been discontinued, and a lot of local SEO advice online still describes a section you may no longer be able to use.
+
+#### What actually replaced the Questions and Answers section on Google Business Profile?
+
+BrightLocal reports that Ask Maps replaced it. Google describes Ask Maps as a conversational experience in Google Maps, powered by its Gemini models, that lets a person type a question in their own words and get a short generated answer instead of scrolling through questions other people typed. On a business listing it shows up as a search bar labeled "Ask Maps about this place," along with a few suggested questions that Google writes itself.
+
+The timeline, as BrightLocal reports it, runs like this. In September 2025 Google said it planned to discontinue the Business Profile Q&A API while it updated the feature. Local SEOs then reported the "Ask a question" button disappearing from live listings. On November 3, 2025, the API was retired, which meant that software could no longer read or post questions and answers on a business's behalf. Google's own schedule of discontinued Business Profile APIs lists the My Business Q&A API with that same date. BrightLocal also relays Google's own pitch for the change: instead of answering dozens of specific questions that can go stale, owners provide answers that Google uses to respond to similar questions from other customers.
+
+#### Is the Q&A section really gone for every business?
+
+Not in a way anyone can confirm for every listing. BrightLocal calls the feature officially discontinued, while other sources describe it disappearing gradually. Google's published schedule covers the API, not the public section, so what you see on any one listing may differ from what the business across town sees.
+
+Ask Maps is also rolling out unevenly. Google announced on March 12, 2026 that Ask Maps was rolling out in the U.S. and India on Android and iOS, with desktop coming soon. BrightLocal adds that it was missing for some categories, including healthcare providers and counseling services, and for some categories that attract spam. The honest reading is this: plan as though the old section is going away, and do not assume the listing a customer sees looks like the one you see.
+
+#### Where does Ask Maps get its answers?
+
+Ask Maps draws on the information a business has already published. BrightLocal reports that answers come from the Business Profile details, the reviews, and the business's website, and that Google turns to third party sources only when those do not cover the question. If nothing answers it, Ask Maps says there is not enough information instead.
+
+That has a practical meaning. The answer a shopper sees is only as accurate as the weakest of those sources. An outdated holiday hours line, a service you stopped offering that is still on your website, or a review that mentions a long wait can all end up inside an answer. If Ask Maps is what answers the question, the quality of what you have published is the reply.
+
+#### What should you do with your old Q&A content?
+
+Move it onto your own website, where you control it and where Ask Maps can read it. Work through these steps in order.
+
+- Copy every question and answer your listing still shows into a document before it disappears. The questions customers actually asked are a ready made list of what people want to know.
+
+- Turn the real ones into a short FAQ section on a service page or on a page of its own, one clear question and a two or three sentence answer each, in plain language.
+
+- Complete the rest of your profile. Google's own help page says local results are based on relevance, distance and prominence, and that complete, detailed business information helps Google match you to searches. Hours, services, description and contact details all count.
+
+- Keep your business name, address and phone number the same everywhere they appear. The post on [NAP consistency](https://marieglowstudio.com/blog/nap-consistency-the-local-seo-basic-that-ai-search-engines-care-about-too) explains why.
+
+- Read your recent reviews as if they were part of your FAQ, because for Ask Maps they are.
+
+If you want a full walk through of the profile itself, the [Google Business Profile checklist](https://marieglowstudio.com/blog/google-business-profile-checklist) covers every field.
+
+#### How do you check what Ask Maps says about your business?
+
+Open Google Maps on your phone, find your listing, and ask it the questions customers ask you. Do you take walk-ins. Where do I park. Do you work on this kind of job. What does a first appointment include. Read each answer with a skeptical eye.
+
+If an answer is wrong, do not treat it as a glitch to complain about. Trace it to the source: your profile, your website or a review. Fix the source, then check again later. Because Ask Maps launched in March 2026 in the U.S. and India on Android and iOS, ask a friend with a different phone to try the same questions. Write down what you see and the date, because this feature is still changing.
+
+#### What does this change for a salon, a contractor or a coach?
+
+It makes your website's plain answers more valuable for service businesses, because the questions people ask before booking are exactly the ones Ask Maps is built to answer. A salon owner can answer whether walk-ins are welcome, how long a color appointment takes and how to book. A contractor can state which towns the crew serves and how to ask for an estimate. A coach or consultant can say whether sessions happen online or in person and what a first call covers.
+
+A product business benefits the same way, with different questions: shipping times, return rules, custom orders and where to find sizing. Whichever kind of business you run, the work is the same. Say it once, clearly, on your own site, and keep it current.
+
+Nothing here guarantees a ranking or that Ask Maps will quote you. Marie Glow Studio's [SEO Foundations Setup](https://marieglowstudio.com/seo-foundations) covers up to 10 pages and includes Google Business Profile optimization alongside a keyword map, titles, meta descriptions, schema markup and internal linking, and it makes no ranking guarantees. If you only want to know what is wrong first, the [Website SEO Audit](https://marieglowstudio.com/website-seo-audit) includes a local SEO check of your Business Profile and your name, address and phone consistency.
+
+For the wider picture on getting found nearby, see [local SEO for service businesses](https://marieglowstudio.com/blog/local-seo-for-service-businesses).
+
+#### Frequently asked questions
+
+**Is Google Business Profile Q&A gone for good?**
+
+Google discontinued the Q&A API on November 3, 2025, and BrightLocal reports that Ask Maps is replacing the section. Sources differ on how far the removal has reached, so plan as though the section is going away.
+
+**Can I still answer customer questions on my Google Business Profile?**
+
+If your dashboard no longer shows the option to add or answer questions, you cannot, and BrightLocal reports the option is disappearing from listings. Put those answers in a short FAQ on your own website and keep your profile details complete instead.
+
+**Where does Google Ask Maps get its answers about a business?**
+
+BrightLocal reports that Ask Maps draws on the Business Profile details, reviews and the business website, then on third party sources if those do not cover the question.
 
 ### Website Copy That Converts: How to Write Site Copy Like a Conversion Copywriter
 
