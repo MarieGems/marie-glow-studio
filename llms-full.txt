@@ -3282,9 +3282,92 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (115)
+## Blog posts (116)
 
 Index: https://marieglowstudio.com/blog/
+
+### Pinterest Analytics: Which Numbers Actually Matter for a Small Business
+
+URL: https://marieglowstudio.com/blog/pinterest-analytics-which-numbers-actually-matter-for-a-small-business
+Topic: How Pinterest Works | Published: 2026-12-03
+
+The Pinterest analytics numbers that matter most are impressions and saves for awareness, and outbound clicks for traffic to your website. Pin clicks are a different number: they only open the Pin in closeup, so they do not tell you anyone reached your site. Judge each Pin against the goal it was made for.
+
+Pinterest Analytics shows a long list of metrics, and it is easy to stare at the biggest number on the screen and feel either pleased or discouraged. You do not need to track all of it. This guide, built from Pinterest's own analytics help, sorts the numbers by the question each one answers, so you can check in for ten minutes and know what to do next.
+
+#### Which Pinterest analytics numbers matter most for a small business?
+
+Four numbers cover most decisions: impressions, saves, outbound clicks and, for context, engagement rate. Pinterest lists impressions, saves, Pin clicks, follows and outbound clicks as core metrics on every Pin, whatever the format. Video Pins add video views, watch time and average watch time.
+
+Which number answers which question
+
+| Your goal | Number to watch | Where it can mislead you |
+
+| Be seen by more people | Impressions | Counts times a Pin was on screen, not whether anyone cared |
+
+| Be remembered and found again | Saves and save rate | A save is interest, not a visit to your site |
+
+| Send visitors to your website | Outbound clicks and outbound click rate | Only counted from the date the link was added to the Pin |
+
+| Understand overall response | Engagement rate | Blends saves, Pin clicks and outbound clicks into one figure |
+
+#### What is the difference between a Pin click and an outbound click?
+
+A Pin click opens the Pin in closeup on Pinterest, while an outbound click takes the person off Pinterest to a destination such as your website. Pinterest defines Pin clicks as the total clicks on your Pin that open it in closeup, and outbound clicks as the number of times people take actions that lead off Pinterest.
+
+It is easy to confuse the two. A Pin with a lot of Pin clicks can look like a winner, yet nobody may have reached your shop, booking page or blog post. If traffic is what you want, put outbound clicks and outbound click rate at the top of your report, and treat Pin clicks as a sign that the image and title made people curious.
+
+#### What do impressions and saves tell you?
+
+Impressions tell you how often your Pins were on screen, and saves tell you how often people kept a Pin on one of their own boards. Together they measure awareness. Pinterest describes an impression as a time a Pin or ad was on screen and a save as a time someone saved your Pin to a board.
+
+Use them to ask whether the right audience is finding you. If impressions are healthy but saves are thin, the keywords may be reaching people, but the image or title is not giving them a reason to keep it. If saves are strong on a particular topic, that is a signal to make more Pins on that topic. Neither number says anything about sales on its own, so do not stop here.
+
+#### Which number shows traffic to your website?
+
+Outbound clicks show traffic, but only your website's own analytics confirm what those visitors did after they arrived. Pinterest's outbound click count stops at the click. It cannot tell you whether the person read the post, added something to a cart or requested a quote.
+
+Pinterest's help page makes one more useful point: if most of your impressions are on mobile, optimize your website for mobile, and if an item on your site is driving traffic, make sure it is available and feature it in more Pins. That is why a Pinterest report and a website report belong side by side. If you have not looked at how your site behaves on a phone, start with why mobile-first design matters.
+
+#### How do you connect Pinterest numbers to sales or bookings?
+
+Connect them by tagging the links on your Pins so your own tools show Pinterest as the source. A tracking tag on the destination link, usually called a UTM parameter, tells your website analytics which visits came from which Pin. Your store, booking tool or contact form then records what happened after the visit.
+
+The idea is the same for both kinds of business. A shop owner follows a Pin from outbound click to product page to order. A salon, contractor or coach follows it from outbound click to the booking page, quote form or call button. Pinterest is the top of that path, so read its numbers as the start of the story, not the end. For a closer look at how this slow, search-driven traffic builds, see [how Pinterest drives long term website traffic](https://marieglowstudio.com/blog/pinterest-long-term-website-traffic).
+
+#### How often should you check, and what should you compare against?
+
+Check once a month, and compare each month with your own previous months rather than with another account. A Pin can stay findable for a long stretch, as the long term traffic guide linked above explains, so a single week of numbers tells you very little. Pinterest also notes that outbound clicks are measured from the date a link is added, which is another reason to compare like with like.
+
+Here is a simple monthly routine you can finish in ten minutes:
+
+- Set the date range to the last full month and compare it with the month before.
+
+- Note impressions and saves, then ask whether they moved in the direction you expected.
+
+- Look at outbound clicks and outbound click rate, and find the two Pins with the most outbound clicks.
+
+- Open your website analytics for the same dates and see which pages those visitors reached.
+
+- Write one sentence about what to make more of next month.
+
+This guide gives no benchmark figures, because results depend on your topic, your competition and how consistently you publish. Nothing in analytics guarantees traffic or sales. What it does give you is a way to stop guessing. To understand what makes a Pin appear in the first place, read [how Pinterest decides which Pins to show](https://marieglowstudio.com/blog/how-pinterest-decides-which-pins-to-show).
+
+If reading analytics is the part you would rather hand off, the [Pinterest SEO Audit](https://marieglowstudio.com/pinterest-audit) from Marie Glow Studio includes a review of your analytics along with your profile, boards, keywords and Pins, and returns one document with the fixes ranked for the next 30 days. Monthly Pinterest Management includes a monthly analytics review and performance summary.
+
+#### Frequently asked questions
+
+**What is the difference between Pin clicks and outbound clicks on Pinterest?**
+
+A Pin click opens the Pin in closeup on Pinterest. An outbound click takes the person off Pinterest to a destination such as your website, so outbound clicks are the number to watch if you want traffic.
+
+**Which Pinterest metric shows how often your Pins were seen?**
+
+Impressions, which Pinterest defines as the number of times your Pins were on screen. It counts appearances, not individual people. Saves and save rate show how often a Pin was kept on a board.
+
+**How often should a small business check Pinterest Analytics?**
+
+Once a month is enough. Compare the last full month with the one before it, then check your website analytics for the same dates.
 
 ### What Replaced Google Business Profile Q&A, and What to Do About It
 
