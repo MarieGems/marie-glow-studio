@@ -3282,9 +3282,94 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (116)
+## Blog posts (117)
 
 Index: https://marieglowstudio.com/blog/
+
+### Mobile-First Website Design: Why It Is No Longer Optional
+
+URL: https://marieglowstudio.com/blog/mobile-first-website-design-why-it-is-no-longer-optional
+Topic: Shopify and Web Design | Published: 2026-12-04
+
+Mobile-first website design means building the phone version of your site first, because Google uses the mobile version of your content for indexing and ranking. A site that is hard to use on a phone, or that shows less on a phone than on a desktop, can lose visibility and customers at the same time.
+
+Many small business owners still design and review their site on a laptop, then assume the phone version will sort itself out. It often does not. This guide explains what Google says about mobile-first indexing, what to check on your own phone this week, and what changes depending on whether you sell products or services.
+
+#### What does mobile-first indexing mean for a small business website?
+
+Mobile-first indexing means Google reads and ranks your pages based on how they appear to a smartphone, not a desktop browser. Google's documentation says it uses the mobile version of a site's content, crawled with its smartphone agent, for indexing and ranking.
+
+The practical consequence is simple. Whatever your phone version shows is what Google knows about your page. If a paragraph, a product detail or your service area only appears on the desktop layout, Google may never see it. Your desktop design still matters to the people who use it, but it is no longer the version search is built from.
+
+#### Is a mobile-friendly website actually required?
+
+Strictly, no, but in practice you should treat it as required. Google states that it is not required to have a mobile version of your pages for your content to be included in search results, and that it is very strongly recommended. In other words, Google will not remove a desktop-only site, but it can only index what a phone can show it, and a visitor on a phone will leave a page they cannot use.
+
+Google recommends responsive design as the easiest pattern to build and maintain. A responsive site serves the same code on the same web address to every device and rearranges the layout to fit the screen. For a small business, that is also the simplest option, because there is one site to update instead of two.
+
+#### What should be the same on your phone and desktop versions?
+
+The content, the headings and any structured data should match. Google's guidance says the mobile version should hold the same primary content as the desktop version, and warns that a mobile page with less content can lose traffic once a site is indexed mobile-first. Its advice is to move content into accordions or tabs to save space instead of deleting it.
+
+- Content: product descriptions, service descriptions, prices where you show them, and contact details all appear on the phone version.
+
+- Headings: use the same clear headings on both versions.
+
+- Structured data: if you use it, it should be on both versions. Google names breadcrumb, product and video markup as the first to carry over.
+
+- Robots settings: do not block the phone version with a different noindex or nofollow tag.
+
+- Loading: do not hide key content behind a swipe, tap or typing action, because Google does not load content that needs an interaction.
+
+If your site was built on a responsive template, most of this is already true, since responsive design shows the same content and metadata on every screen size.
+
+#### How do you check your own site on a phone in ten minutes?
+
+Open your site on your own phone and try to do the one thing a customer comes to do. Do not browse it as the owner who knows where everything is. Pretend you are a stranger on a bus.
+
+- Load your homepage on mobile data, not your home Wi-Fi, and notice how long it takes before you can read anything.
+
+- Read the first screen. Can you tell what you sell or do, and where, without zooming?
+
+- Tap through the menu. Does every item open the right page, and can you get back?
+
+- Find the next step: the buy button, the booking link, the quote form or the phone number. Can you reach it with one thumb?
+
+- Fill in the form or start a checkout. Do the keyboard and field labels cooperate?
+
+- Compare one product or service page with the desktop version. Is anything missing?
+
+Write down every moment you frowned. That list is your repair plan, and it will be more honest than any score. For a longer list of what a business site needs, see [small business website essentials](https://marieglowstudio.com/blog/small-business-website-essentials).
+
+#### How do you know how many of your visitors use a phone?
+
+Check your own analytics instead of trusting a number you read somewhere. Many sources say that a large share of small business web traffic is mobile, but the split varies by industry, by where your traffic comes from, and by season. Your own report shows the real split for your site, and the device breakdown is usually a standard view in whichever analytics tool you use.
+
+Pinterest is a good example of why this matters. Pinterest's analytics help notes that if most of your impressions are on mobile, you can optimize your website for mobile. A shop that gets visitors from Pins and sends them to a page that is slow or awkward on a phone loses the visitor it worked to attract. Look at where your visitors come from before you decide how much of your attention the phone layout deserves.
+
+#### What does mobile-first design look like for a product shop and for a service business?
+
+For a product shop, it means a customer can find, understand and buy an item with one hand. For a service business, it means a customer can understand the service and reach you in a tap. The goal is the same: remove the steps between interest and action.
+
+A shop owner should check that product photos load quickly, that variations such as size and color are easy to choose, and that the cart and checkout work without pinching and zooming. A salon, contractor, coach or consultant should check that the phone number is a tap-to-call link, that a booking or quote request is visible without scrolling far, and that the service area or the type of work is stated near the top. Someone searching from a driveway or a waiting room is not going to hunt through a menu.
+
+Both kinds of business also benefit from fewer, clearer pages. The [homepage design tips for small businesses](https://marieglowstudio.com/blog/homepage-design-tips-small-businesses) and the [10 signs your website needs a redesign](https://marieglowstudio.com/blog/10-signs-your-website-needs-a-redesign) are good companions if the phone test turned up a lot of problems.
+
+Marie Glow Studio's [Website Starter](https://marieglowstudio.com/website-starter) is a professionally designed, mobile-responsive one page site customized to your brand colors, fonts, logo, photos and copy, with basic on-page SEO and a contact section included, and for a service business it connects to your existing booking tool, quote form or phone number. If you need a full store or a larger site, see [web design and development](https://marieglowstudio.com/web-design). Nothing about a mobile-friendly layout guarantees rankings or sales, but it removes a reason for a visitor to leave.
+
+#### Frequently asked questions
+
+**What is mobile-first indexing?**
+
+Mobile-first indexing means Google uses the mobile version of a site's content, crawled with its smartphone agent, for indexing and ranking.
+
+**Do I need a separate mobile version of my website?**
+
+No. Google recommends responsive design, which serves the same code on the same address to every device and adjusts the layout to the screen size. One responsive site is also easier to keep up to date.
+
+**What happens if my phone version shows less content than my desktop version?**
+
+Google's guidance says you can expect some traffic loss, because it indexes from the mobile version and gets less information from the page. Moving content into accordions or tabs is better than removing it.
 
 ### Pinterest Analytics: Which Numbers Actually Matter for a Small Business
 
