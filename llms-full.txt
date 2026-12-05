@@ -3282,9 +3282,88 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (117)
+## Blog posts (118)
 
 Index: https://marieglowstudio.com/blog/
+
+### What Near Me Searches Mean for Your Local SEO
+
+URL: https://marieglowstudio.com/blog/what-near-me-searches-mean-for-your-local-seo
+Topic: SEO and Search Visibility | Published: 2026-12-05
+
+A near me search is a request for something close to where the person is standing, so Google leans on their location, not on whether your page repeats the words "near me." For local SEO, that means showing Google clearly what you do, where you are and why people trust you.
+
+Searches such as "nail salon near me" or "plumber near me" are among the most local ones there are, and many owners respond by adding the phrase to every page. That is not how local results are decided. This guide explains what a near me search is, what Google says it weighs, and what a small business can do about it, whether you run a shop with a storefront or a service that travels to the customer.
+
+#### What is a near me search?
+
+A near me search is any query where the person wants a business or service close to their current location, with or without the words "near me." "Coffee near me," "coffee shop open now" and "coffee shop Wichita" all carry local intent. Google treats a search for a type of place, on a phone, as a request for nearby options.
+
+That is why the phrase itself is not a keyword you need to own. The person typing it has not told you where they are. Their device has told Google. What you control is whether Google can tell, from your profile and website, that you are a good match for the thing they want in the place they are.
+
+#### How does Google decide which businesses to show for a local search?
+
+Google says local results are mainly based on three factors: relevance, distance and prominence, which its overview of local results also calls popularity. This comes from Google's own Business Profile help, and it is the best place to start, because it names what you can and cannot change.
+
+The three local ranking factors in Google's own words
+
+| Factor | What Google says it means | What a small business can do |
+
+| Relevance | How well a Business Profile matches what someone is searching for | Fill in complete, detailed business information, and say plainly what you do on your website |
+
+| Distance | How far each business is from the person searching | Nothing directly. Make sure your address and service area are accurate |
+
+| Prominence | How well known a business is, including links from other websites and reviews | Earn honest reviews and mentions, and keep your information consistent |
+
+Google's help page adds that more reviews and positive ratings can help your local ranking. Distance is the one factor you cannot argue with. If you are not close to the searcher, no amount of writing changes that, which is why a business should be honest about the area it really serves.
+
+#### Do you need to put "near me" on your website?
+
+No. Repeating "near me" on a page reads as stuffing, and it does not tell Google or a customer anything. A real place name does. Write "hair salon in Wichita" or "roofing for homes in Derby" in the places a person would naturally say it: your page titles, headings, the first paragraph of a service page, and your contact page.
+
+Use the real names of your city, neighborhoods and the towns you serve, and use them where they are true. A page that lists thirty towns where you have never worked helps nobody. If you serve a few areas well, say which ones. If you want a longer walk through of this for service work, read [local SEO for service businesses](https://marieglowstudio.com/blog/local-seo-for-service-businesses).
+
+#### What should be on your Google Business Profile for near me searches?
+
+Your profile is the part of your business that appears in the map results, so it needs to be complete, accurate and current. Fill in your category, hours, phone number, address or service area, services, and a clear description, then keep them updated when anything changes.
+
+- Business name, address and phone number: match your website exactly. The post on [NAP consistency](https://marieglowstudio.com/blog/nap-consistency-the-local-seo-basic-that-ai-search-engines-care-about-too) explains why small differences cause confusion.
+
+- Hours: include holiday changes. A customer searching from a phone often wants to know whether you are open now.
+
+- Services and products: list the real ones, using the words customers use.
+
+- Photos: use real photos of your space, your work or your products.
+
+- Reviews: ask happy customers, and reply to the ones you receive.
+
+Google is also changing how customers get answers about a listing. See [what replaced Google Business Profile Q&A](https://marieglowstudio.com/blog/what-replaced-google-business-profile-q-a-and-what-to-do-about-it) for what that means for your profile, and the [Google Business Profile checklist](https://marieglowstudio.com/blog/google-business-profile-checklist) for every field to fill in.
+
+#### Does your website need to work on a phone for local searches?
+
+Yes, because a near me search is often made on a phone, sometimes while the person is deciding where to go right now. If your website is slow, hard to read or buries your phone number, the visitor goes to the next result. Make the address, hours, a tap-to-call number and a booking or directions link easy to find without scrolling. The guide to [mobile-first website design](https://marieglowstudio.com/blog/mobile-first-website-design-why-it-is-no-longer-optional) covers how to check this on your own phone.
+
+#### What does near me mean for a business with no storefront?
+
+If you sell online and ship everywhere, near me searches matter little to you, and you should spend your effort on searches that are not tied to a place. If you offer local pickup, run a pop-up, or travel to customers, they matter a great deal. A coach, consultant, cleaner or contractor is in the second group, and a salon or studio that people visit is too.
+
+Decide which group you are in before you change anything. A product shop that ships nationwide does not need a page per town. A service business with a clear service area does need its area stated clearly, on the website and on the profile.
+
+Search is not the same for every business, and no tactic here guarantees you a spot in the map results. If you are unsure where to begin, Marie Glow Studio's [Website SEO Audit](https://marieglowstudio.com/website-seo-audit) includes a local SEO check covering your Google Business Profile, your name, address and phone consistency and your local keywords, and it returns a written, prioritized fix list. The audit reviews the problems and does not make the fixes.
+
+#### Frequently asked questions
+
+**Do I need to add "near me" to my website?**
+
+No. Repeating the phrase does not help. Use the real name of your city, neighborhoods or service area in your titles, headings and service pages, where it is true.
+
+**What three factors does Google say it uses for local results?**
+
+Relevance, distance and prominence, which the Google help page also calls popularity. Relevance is how well your profile matches the search, distance is how far you are from the searcher, and prominence is how well known you are, including reviews and links from other websites.
+
+**Do near me searches matter for an online-only shop?**
+
+Only if you offer something local, such as pickup or events. A shop that ships everywhere should focus on searches that are not tied to a place.
 
 ### Mobile-First Website Design: Why It Is No Longer Optional
 
