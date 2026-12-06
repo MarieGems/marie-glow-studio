@@ -3282,9 +3282,88 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (118)
+## Blog posts (119)
 
 Index: https://marieglowstudio.com/blog/
+
+### Email List Segmentation for Small Businesses: Three Simple Segments to Start With
+
+URL: https://marieglowstudio.com/blog/email-list-segmentation-for-small-businesses-three-simple-segments-to-start-with
+Topic: Email Marketing | Published: 2026-12-06
+
+Email list segmentation means sorting your subscribers into a few groups so each group gets messages that fit it. A small business can start with three segments: people who have bought or booked, engaged readers who still open or click, and lapsed subscribers who have gone quiet. Three groups are enough to begin.
+
+Segmentation sounds like something for big companies with a marketing team and expensive software. It is not. If you can answer "has this person bought from me?" and "have they read anything lately?", you can segment. This guide shows the three groups, how to build them, what to send each one, and how to read the results without fooling yourself.
+
+#### What is email list segmentation, in plain terms?
+
+Email list segmentation is dividing one subscriber list into smaller groups based on something you know about the people in it, such as whether they bought or how they interact with your emails. You still have one list. You simply stop sending every email to everyone.
+
+The reason is relevance. A person who bought a gift from you last week does not need the same message as someone who signed up eight months ago and never opened anything. Sending one message to both treats them as the same reader, and one of them will probably ignore it.
+
+#### Which three segments should a small business start with?
+
+Start with buyers, engaged readers and lapsed subscribers. Each group needs different handling, and each is easy to identify from information your email platform already collects. Most small lists do not need more than three or four groups, and adding more early mostly adds work.
+
+Three starter segments
+
+| Segment | Who is in it | What to send | What to watch |
+
+| Buyers | Anyone who has purchased, booked or hired you | Thank-yous, how-to-use tips, care or follow-up, new items or services that go with what they bought | Clicks, replies and repeat orders |
+
+| Engaged readers | Subscribers who have opened or clicked recently but have not bought | Helpful content, your best sellers, a clear reason to take the next step | Clicks to your shop, booking page or quote form |
+
+| Lapsed subscribers | Subscribers who have not opened or clicked in a stretch you choose | A short "still want these?" note, then a final message before you pause them | Whether anyone comes back |
+
+If your list is small, a fourth group is worth adding: new subscribers who are still in their welcome emails. Keep them out of the other three until the welcome series is done. The [welcome email sequence examples](https://marieglowstudio.com/blog/welcome-email-sequence-examples) show how to handle those first messages.
+
+#### How do you build each segment without extra software?
+
+Use tags, groups or filters in the email platform you already have. Most platforms let you tag a subscriber when they buy or book and filter by recent opens and clicks. The exact buttons differ by platform, so look for words like tag, group or segment in your platform's help section.
+
+- Create a tag for buyers and add it to anyone who has purchased or booked. Many platforms let you add past customers from a file.
+
+- Decide what "recently" means for your list. If you email weekly, a few weeks is recent. If you email monthly, a few months is.
+
+- Build a filter for people who clicked or opened within that window and do not have the buyer tag. That is your engaged group.
+
+- Build a filter for people outside the window. That is your lapsed group.
+
+A caution on opens and clicks: Mailchimp's help pages say that bot activity, such as Apple's Mail Privacy Protection, can falsely inflate both open and click numbers, and recommend excluding it from reports. If your platform can filter bot activity, turn that on. Either way, a reply, a booking or a purchase is a firmer sign of interest than a single open or click.
+
+#### How should you read the results for each segment?
+
+Read each segment's numbers separately, because one blended average hides what is happening. A list average of opens and clicks mixes your most loyal buyers with people who forgot they subscribed, so the average describes nobody.
+
+Compare each segment with its own past results. Buyers will usually respond differently from lapsed subscribers, and that is not a problem to fix. Judge the lapsed group on whether some people return, and judge the buyers on repeat business and replies. You will often see large lift figures quoted for segmentation. They describe other businesses' lists, not yours, so treat them as possibilities, not as numbers your list will match.
+
+No segmentation approach is certain to work for every business. Your results depend on your audience, your offer and how consistently you send.
+
+#### Should a service business segment differently?
+
+A service business can use the same three ideas with different labels. Your buyers are past clients, your engaged readers are people who read your tips but have not booked, and your lapsed group is anyone who has gone quiet. A salon can send rebooking reminders to past clients and a seasonal offer to the readers. A contractor can send maintenance reminders to past customers and an explainer on what to expect from a quote to people who are still deciding. A coach or consultant can invite past clients to a follow-up and send new readers a clear description of a first session.
+
+The test is the same as for a shop: would this message make sense to this person today? If not, it belongs in another segment. For ideas on what to send, see [the five emails every small business needs](https://marieglowstudio.com/blog/five-emails-every-small-business-needs), and for how often to send, [how often you should email your list](https://marieglowstudio.com/blog/how-often-should-you-actually-email-your-list).
+
+#### What if your list is still small?
+
+Segment anyway, but keep it to two groups: buyers and everyone else. With a few hundred subscribers, tiny groups make results hard to read, so do not split further until each group is big enough to tell a pattern from chance. Growing the list matters more at that stage, and [growing an email list from scratch](https://marieglowstudio.com/blog/growing-an-email-list-from-scratch) covers it.
+
+If your subscribers join from Pinterest, note where they came from. The post on [how Pinterest and email marketing work together](https://marieglowstudio.com/blog/pinterest-and-email-marketing) explains the link, and knowing which Pins bring in subscribers shows you what to make more of. A Pinterest SEO Audit from Marie Glow Studio reviews your [Pinterest profile, boards, keywords and Pins](https://marieglowstudio.com/pinterest-audit) and returns a ranked 30 day action plan, which is a place to start if that traffic is a gap.
+
+#### Frequently asked questions
+
+**How many email segments does a small business need?**
+
+Three or four simple ones: buyers, engaged readers, lapsed subscribers and, if useful, new subscribers still in the welcome series.
+
+**Do I need special software to segment my email list?**
+
+No. Most email platforms let you tag subscribers and filter by recent clicks and opens. Look for tags, groups or segments in your platform help section.
+
+**Why read email results per segment instead of as a list average?**
+
+A list average blends loyal buyers with people who have gone quiet, so it describes neither. Reading each segment separately shows what is working for each group.
 
 ### What Near Me Searches Mean for Your Local SEO
 
