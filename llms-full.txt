@@ -3282,9 +3282,106 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (119)
+## Blog posts (120)
 
 Index: https://marieglowstudio.com/blog/
+
+### Digital Strategy vs. Marketing Plan: What Is the Difference
+
+URL: https://marieglowstudio.com/blog/digital-strategy-vs-marketing-plan-what-is-the-difference
+Topic: Digital Strategy | Published: 2026-12-07
+
+Digital strategy vs marketing plan comes down to why versus how. A digital strategy sets the long term direction: who you serve, what your online presence should do for the business, and where your effort goes. A marketing plan turns that direction into dated tasks, usually for one quarter, that whoever does the work can follow.
+
+#### What is the difference between a digital strategy and a marketing plan?
+
+A digital strategy answers why and what for, and it looks years ahead. A marketing plan answers how and when, and it covers a quarter at a time. Guides from Pearl Academy and Gorilla Agency draw the line in the same place, and it holds up for a business of one person as well as a business of fifty.
+
+| Question | Digital strategy | Marketing plan |
+
+| What it answers | Why and what for | How and when |
+
+| Time horizon | Long term | Usually one quarter |
+
+| Who reads it | The owner, making decisions | Whoever does the work |
+
+| How often it changes | Rarely | Often, as results come in |
+
+| What it looks like | A few clear sentences and a map | A dated task list |
+
+If you remember one line, remember this one: the strategy decides what is worth doing, and the plan decides what happens on Tuesday.
+
+#### Why does a small business need both?
+
+A small business needs both because each one fails without the other. A strategy with no plan stays an idea that never reaches the website, the email list or the Pinterest account. A plan with no strategy fills the calendar with tasks nobody can judge, so every post, page and email feels equally important.
+
+This matters most for owners who do everything themselves. When you are the one writing the emails and updating the site, you do not have spare hours for work that does not connect to anything. A short strategy is what lets you say no to a task with a clear reason.
+
+#### What does a digital strategy look like for a one person business?
+
+For a one person business, a digital strategy is a short written statement of who you serve, what you want people to do after they find you, and which channels you will use to get them there. It does not need to be long. It does need to be written down, because a direction that lives only in your head cannot be handed to anyone else.
+
+Here are two examples of the kind of thing a strategy says. They are illustrations of the format, not predictions for any particular business.
+
+- A shop selling handmade goods might decide that new customers should find it through search and Pinterest, and that every first purchase should lead to the email list so repeat sales do not depend on a social feed.
+
+- A salon, a contractor or a coach might decide that nearby customers should find them through local search, land on one clear service page, and be able to ask for a quote or a booking in a single step.
+
+Notice what is missing from both: dates, post counts and tool names. Those belong in the plan.
+
+#### What does a marketing plan look like for the next quarter?
+
+A marketing plan for the next quarter is a dated list of specific tasks, each tied to one part of the strategy. It names what gets done, in what order and by when, and it says how you will know whether it worked. Because it is short and specific, it can be handed to a helper, a freelancer or a future version of you.
+
+- Pick the one or two goals from the strategy that matter this quarter.
+
+- List the tasks that move those goals, such as fixing a page, publishing a set number of posts or setting up one email.
+
+- Give each task an owner and a date.
+
+- Choose the numbers you will check at the end, such as visits to the page, sign ups or inquiries.
+
+- Set a review date, and rewrite the plan then, not before.
+
+The review date is the part most small businesses skip. A plan is meant to change when the numbers say it should. A strategy is meant to stay put while the plan changes underneath it.
+
+#### How do you tell which one your business is missing?
+
+You can tell by what is going wrong. If you are busy but cannot say what the work is for, the strategy is missing. If you know exactly what you want but nothing seems to get done, the plan is missing. Most small businesses have one of the two in their heads and neither on paper.
+
+- You post, email and update the site, but cannot say which of those matters most: write the strategy.
+
+- You have a clear goal but keep running out of time before you reach it: write the plan.
+
+- You change tactics every few weeks after seeing what another business does: write the strategy, then protect it.
+
+- You feel behind and do not know what to do first: write the strategy, then a one quarter plan.
+
+If you are not sure where your results stand, [how to measure small business marketing](https://marieglowstudio.com/blog/how-to-measure-small-business-marketing) explains which numbers are worth checking before you write either document.
+
+#### Where does the Digital Strategy Roadmap fit in?
+
+The Digital Strategy Roadmap from Marie Glow Studio covers both halves for a business that already has a website, a Pinterest account or an email list running. It includes a map of the customer journey across your website, search, Pinterest, email and tools, a written list of where people are dropping off today, a 90 day plan with priorities in order, and a walkthrough call. The studio delivers it within 10 business days once everything needed to begin has been received.
+
+If you want the background first, [what a digital strategy is for a small business](https://marieglowstudio.com/blog/what-is-digital-strategy-for-small-business) covers the idea, and [what a 90 day digital strategy roadmap looks like](https://marieglowstudio.com/blog/what-a-90-day-digital-strategy-roadmap-actually-looks-like) shows the planning side. When you are ready for the written version, the [Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap) page lists exactly what you receive. Nothing here guarantees traffic or sales; a strategy and a plan make your effort easier to aim, and results still depend on your market and your consistency.
+
+#### What should you do this week?
+
+This week, write three sentences: who you serve, what you want them to do after they find you, and which two channels you will put effort into. That is a working strategy. Then open [where to start with small business marketing](https://marieglowstudio.com/blog/where-to-start-with-small-business-marketing) and choose the first quarter's tasks from it. You can refine both documents later, and a rough version you actually use beats a polished one you never finish.
+
+#### Frequently asked questions
+
+**Can a small business write a marketing plan without a digital strategy?**
+
+You can, but the plan has nothing to measure its tasks against. Without a stated direction, a plan tends to become a list of things that are easy to do instead of things that move the business forward.
+
+**How long should a digital strategy last before it is revisited?**
+
+A strategy is the long term piece, so it changes rarely, usually when the business changes who it serves or what it sells. The marketing plan underneath it is the part that gets reviewed every quarter.
+
+**Which should a business owner write first, the strategy or the plan?**
+
+The strategy, even if it is only a few sentences. Once you know who you serve and what your online presence should do, the plan for the next quarter becomes a short list instead of a guess.
 
 ### Email List Segmentation for Small Businesses: Three Simple Segments to Start With
 
