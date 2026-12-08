@@ -3282,9 +3282,98 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (120)
+## Blog posts (121)
 
 Index: https://marieglowstudio.com/blog/
+
+### Do Hashtags Still Work on Pinterest? What to Use Instead of Hashtag Lists
+
+URL: https://marieglowstudio.com/blog/do-hashtags-still-work-on-pinterest-what-to-use-instead-of-hashtag-lists
+Topic: Keywords and Getting Found | Published: 2026-12-08
+
+Pinterest hashtags vs keywords is a question where sources differ. Tailwind's guide treats hashtags as ranking factors, especially for recent pins, while other advice puts keywords in titles, descriptions and board names first. Either way, plain keyword phrases are the safer place to spend your effort.
+
+#### Do hashtags still work on Pinterest?
+
+Sources differ on how much hashtags count. Tailwind's current hashtag guide (tailwindapp.com/blog/pinterest-hashtags) says Pinterest treats hashtags as ranking factors, especially for recent pins, and suggests 2 to 8 per pin. Other advice describes hashtags as a minor factor used in pin descriptions, with keywords in titles, descriptions and board names doing more of the work. We could not find a Pinterest help page that settles it.
+
+Keep in mind that Tailwind sells Pinterest tools, so any single company's emphasis deserves a little care. The practical reading is simple: a few relevant hashtags in a description are low effort, and keyword phrases in plain sentences are worth more of your time either way. Pinterest's own help pages are the place to confirm current behavior.
+
+#### What is the difference between a hashtag and a keyword?
+
+A keyword is the word or phrase a person types into the Pinterest search bar. A hashtag is that same phrase with a pound sign in front of it. A keyword can appear anywhere your words do, while hashtags are generally used inside a description, so a keyword written in a normal sentence is the more flexible tool.
+
+- Keyword: "vegan dinner ideas for two" in a pin title or the first line of a description.
+
+- Hashtag: "#veganrecipes" at the end of a description.
+
+- Board name: a plain keyword phrase. Hashtags are not normally used there.
+
+The example phrases above are only illustrations of the format. Your own phrases come from your own search research, not from a list.
+
+#### Where should keywords go on a pin and a board?
+
+Keywords belong in five places: the pin title, the first sentences of the description, the board name, the board description, and the image alt text and file name. Those are the spots where your words describe a pin or board, so each one should carry the phrase a real person would search for, written so it still sounds like a person wrote it.
+
+| Where | What to write |
+
+| Pin title | The main search phrase, plainly stated and specific to the pin |
+
+| Pin description | One or two natural sentences that use the main phrase early, then a related phrase |
+
+| Board name | A short, clear phrase a person would actually search |
+
+| Board description | A sentence or two that names the topic and who the board helps |
+
+| Image alt text and file name | A plain description of the image, which also helps accessibility |
+
+For a full walk through of each field, [where to use keywords on Pinterest](https://marieglowstudio.com/blog/where-to-use-keywords-on-pinterest) covers the placement in more detail.
+
+#### How do you find the keywords to use instead of hashtags?
+
+You find them by watching what Pinterest itself suggests. Type your topic into the Pinterest search bar and read the phrases that appear underneath it. Those suggestions come from what people search, so they are a free list of real wording.
+
+- Start with the plain name of what you offer.
+
+- Type it into the search bar and note the suggested endings.
+
+- Choose the phrase closest to what the pin actually shows.
+
+- Put that phrase in the title and the first line of the description.
+
+- Save one or two related phrases for the rest of the description.
+
+Two guides on this site go deeper: [using the Pinterest search bar for free keyword ideas](https://marieglowstudio.com/blog/how-to-use-pinterests-search-bar-autocomplete-for-free-keyword-ideas) and [finding long tail keywords on Pinterest](https://marieglowstudio.com/blog/find-long-tail-keywords-pinterest). Longer, more specific phrases are usually a better fit for a small business than the broadest terms, since they describe a pin more exactly.
+
+#### What if you already use hashtag lists?
+
+If you already use hashtag lists, you do not need to go back and delete them. Keep a small number that are relevant to the pin (Tailwind suggests 2 to 8) and move the keyword phrase to the front of the description, where it does more. A long block of hashtags pasted at the end of every description is the habit to retire, because it takes space that a readable sentence could use.
+
+The same goes for stuffing descriptions with phrase after phrase. A description is read by a person deciding whether to click, so it should still read like writing. Our post on [Pinterest keyword research](https://marieglowstudio.com/blog/pinterest-keyword-research) explains how to pick a small set of phrases and use them with restraint.
+
+#### How can you check whether your keywords are working?
+
+You check by looking at what your pins and boards are written around, then comparing it with what people actually search. If your titles are clever but vague, or your boards have names only you would understand, the words are the likeliest problem. That is the kind of gap a review catches quickly.
+
+The Pinterest SEO Audit from Marie Glow Studio is a full review of your profile, bio, boards, board titles and descriptions, keywords and existing pins, plus a ranked 30 day action plan, delivered as a single document within 4 business days. You can read what it covers on the [Pinterest SEO Audit](https://marieglowstudio.com/pinterest-audit) page. It is a review and a plan, not hands on posting, and no choice of hashtags or keywords can promise traffic or sales, because what you see depends on your niche and how steadily you keep pinning.
+
+#### What should you change first?
+
+Change one thing first: rewrite the title and opening line of your five most important pins so each starts with the phrase a customer would search. Leave the hashtags as they are for now. Once those five are done, move to your board names, and then the rest of the account as time allows.
+
+#### Frequently asked questions
+
+**Should I add hashtags to every Pinterest pin?**
+
+Not as a habit. Sources differ on how much hashtags count, and they are generally used in pin descriptions, so a few relevant ones are harmless, but the time is better spent on the title and the first sentences of the description.
+
+**What is the difference between a Pinterest hashtag and a keyword?**
+
+A keyword is a word or phrase a person types into the Pinterest search bar, and it can appear anywhere your text does. A hashtag is a keyword with a pound sign, and it is generally used inside a pin description.
+
+**Where should keywords go instead of hashtags on Pinterest?**
+
+In the pin title, the first sentences of the description, the board name, the board description and the image alt text and file name, written in plain words that read naturally.
 
 ### Digital Strategy vs. Marketing Plan: What Is the Difference
 
