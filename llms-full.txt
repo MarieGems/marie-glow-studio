@@ -3282,9 +3282,98 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (121)
+## Blog posts (122)
 
 Index: https://marieglowstudio.com/blog/
+
+### How to Choose Brand Colors for a Small Business Without Guessing
+
+URL: https://marieglowstudio.com/blog/how-to-choose-brand-colors-for-a-small-business-without-guessing
+Topic: Branding and Launching | Published: 2026-12-10
+
+To choose brand colors for a small business without guessing, define your personality and your audience first, then build a palette of three to five colors: a primary, a few secondaries and a neutral. Last, test the pairs for contrast so the text is readable, and use the same colors everywhere.
+
+#### What should you decide before you pick a single color?
+
+Decide who the brand is for and how it should feel, because the colors are a result of those answers, not the starting point. Guides from Fit Small Business, Vistaprint and Vecteezy all begin in the same place: personality and audience first, color second. Picking a favorite shade first is the quickest way to end up redoing the palette later.
+
+- Write down three to five words for how the brand should feel, such as calm, bold or playful.
+
+- Describe who you are talking to and where they will meet the brand.
+
+- Look at what the businesses around you use, so you can choose to fit in or to stand apart on purpose.
+
+- Only then start looking at colors.
+
+If you have not answered these yet, [branding questions to answer before you design a single thing](https://marieglowstudio.com/blog/branding-questions-to-answer-before-you-design-a-single-thing) is a good place to start.
+
+#### How many colors does a brand palette need?
+
+A small business brand palette needs three to five colors. That is one primary color, a few secondary colors and a neutral. The primary does most of the work, the secondaries support it, and the neutral keeps the page readable. A palette larger than that gets hard to apply the same way on a website, a package and a social graphic.
+
+| Role | What it does | Where it shows up |
+
+| Primary | The color people link to your brand | Logo, buttons, headers |
+
+| Secondary (one to three) | Supports the primary and adds variety | Accents, icons, section backgrounds |
+
+| Neutral | Keeps text and spacing calm | Body text, backgrounds, borders |
+
+For a real example, the Marie Glow Studio site is built on a light lilac background, a plum accent color and a dark ink for text. That is a primary, a supporting accent and a neutral, which is the same shape you are aiming for.
+
+#### How do you pick the primary color?
+
+Pick the primary color by testing a short list against your personality words and your audience, not by choosing the one you like most. Color associations are a useful starting point, but they vary by culture and by industry, so treat them as a hint and not a rule. A calm brand and a playful brand can both use purple and look nothing alike, because the shade, the pairing and the type do as much work as the hue.
+
+- Narrow to two or three candidates that fit the feeling you wrote down.
+
+- Put each one next to a sample of your logo, a button and a block of text.
+
+- Look at them on a phone as well as a computer, since many people will see the brand on a small screen.
+
+- Choose the one that still looks right in every setting.
+
+#### How do you check that your colors are readable?
+
+Check readability by testing every text and background pair with a contrast checker. The WCAG accessibility guidelines ask for a contrast ratio of at least 4.5 to 1 for normal size text and 3 to 1 for large text. A pale color on a white page can look elegant and still be hard to read, so this check protects your customers and your message.
+
+Do this before the palette is final, not after the logo and website are built. A pair that fails can often be fixed by darkening one shade, and it is far cheaper to fix on paper than on a finished site. Accessible contrast also helps people reading in bright light or on a worn phone screen.
+
+#### How do you keep colors consistent once you have chosen them?
+
+Keep colors consistent by writing the palette down once, with the exact color codes, and using that list every time. Consistency is what turns a set of colors into a brand, because people recognize repeated color before they read a word. A short style guide with the codes, the roles and a few do and do not examples is enough for a small business.
+
+- Save the exact codes for every color in one place.
+
+- Name the role of each color, so anyone helping you knows which one is for buttons.
+
+- Use the same palette on your site, your social graphics, your packaging and your emails.
+
+- Resist adding a new color for each new project.
+
+Inconsistent color is also one of the common slips covered in [branding mistakes small businesses should avoid](https://marieglowstudio.com/blog/branding-mistakes-small-businesses-should-avoid), and [why cohesive branding matters](https://marieglowstudio.com/blog/why-cohesive-branding-matters-for-small-businesses) explains what it costs you.
+
+#### Do you have to figure out the palette alone?
+
+You do not have to figure it out alone, and you do not have to learn design to get it right. The Complete Website and Brand Identity package from Marie Glow Studio covers a custom logo, a color palette, font recommendations, a visual direction and a style guide, alongside the full site build. If you already have branding you want to keep, you can say so during intake and the focus shifts to the website. See the [Complete Website and Brand Identity package](https://marieglowstudio.com/complete-website-package) for what is included.
+
+#### What is the simplest next step?
+
+The simplest next step is to write your three to five personality words and your one line description of your customer today. Everything else in the palette follows from those two lists. Come back to the colors once they are written, and test them on a phone before you commit.
+
+#### Frequently asked questions
+
+**How many colors should a small business brand use?**
+
+Three to five is the usual range: one primary color, a few secondary colors and a neutral. A palette that size is easy to use consistently, which matters more than variety.
+
+**Does color psychology decide which brand colors to pick?**
+
+Not on its own. Color meanings vary by culture and context, so start with your brand personality and your audience, and treat common color associations as one input rather than a rule.
+
+**How do you check that brand colors are readable?**
+
+Test each text and background pair with a contrast checker. The WCAG accessibility guidelines ask for a contrast ratio of at least 4.5 to 1 for normal size text and 3 to 1 for large text.
 
 ### Do Hashtags Still Work on Pinterest? What to Use Instead of Hashtag Lists
 
