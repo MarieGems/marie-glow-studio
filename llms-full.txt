@@ -3282,9 +3282,84 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (124)
+## Blog posts (125)
 
 Index: https://marieglowstudio.com/blog/
+
+### Does Your Small Business Website Need to Be ADA Accessible?
+
+URL: https://marieglowstudio.com/blog/does-your-small-business-website-need-to-be-ada-accessible
+Topic: Shopify and Web Design | Published: 2026-12-13
+
+Yes, your small business website most likely needs to be accessible. The Americans with Disabilities Act covers businesses open to the public, and the Department of Justice says that includes the goods and services you offer online. Its guidance describes no exception for small businesses, so the real question is how to do it well.
+
+#### Does the ADA apply to a small business website?
+
+The ADA applies to a small business website when the business is open to the public. The Department of Justice (DOJ) web guidance explains that Title III of the ADA covers businesses open to the public, which the law calls public accommodations, and that those businesses must give people with disabilities full and equal enjoyment of their goods and services. The DOJ also states that it has taken the position since 1996 that the ADA applies to web content.
+
+Nothing in that guidance sets a minimum number of employees or a minimum revenue. The honest limit is that this post is general information based on the DOJ guidance, not legal advice. If you want a legal answer for your own situation, ask a lawyer who handles accessibility.
+
+#### Is WCAG 2.1 AA required for a business website?
+
+WCAG 2.1 Level AA is the common benchmark for a business website, but the DOJ does not name it as a required standard for private businesses. The Web Content Accessibility Guidelines (WCAG) are published by the World Wide Web Consortium. The DOJ guidance says businesses have flexibility in how they comply, and it points to WCAG as helpful technical guidance.
+
+The picture is different for state and local governments. The DOJ's rule for public entities does require WCAG 2.1 Level AA, and that rule is often the source when an article says the law requires it. For a business, treat WCAG 2.1 AA as a sensible target rather than a legal checkbox, because it gives you a concrete list of things to test.
+
+#### What accessibility barriers does the DOJ point to?
+
+The DOJ web guidance lists examples of barriers that keep people with disabilities from using a website, and most of them are design and setup choices that can be fixed. It does not rank them. These five come straight from that guidance:
+
+- Poor color contrast. Light gray text on a light background is hard or impossible to read for people with limited vision or color blindness.
+
+- Color used alone to carry meaning. A red label that is the only sign of an error means nothing to someone who cannot tell the colors apart.
+
+- Images with no alt text. A person using a screen reader hears nothing useful about a product photo or a chart without a short, descriptive text alternative.
+
+- Navigation that needs a mouse. If menus, buttons and forms cannot be reached with a keyboard, some visitors cannot use the site at all.
+
+- Forms without labels or clear instructions. A quote request or checkout form is where a visit becomes a sale, so an unlabeled field blocks the most important step.
+
+#### What can you check on your own website this week?
+
+You can test the five barriers above yourself in about an hour, without special software. Work through them in this order, and write down each problem you find so you can fix the busiest pages first.
+
+- Put your mouse aside and press the Tab key through your homepage. Can you reach every link, button and form field, and can you see where you are?
+
+- Look at your text on its background. If you have to squint at a gray line, that text is likely hard or impossible to read for a visitor with low vision.
+
+- Open your product or service images and check that each meaningful image has a short, plain description in its alt text.
+
+- Open your contact, quote or checkout form and confirm that every field has a visible label that says what to type.
+
+- Test the tools you embed, such as a booking calendar, a payment step or a chat box. A visitor cannot tell which part of the page comes from another company, so test these tools as carefully as the rest of the page.
+
+This list is a starting point, not a full audit. The DOJ says its own list of practices is not complete.
+
+#### Does this matter more for a service business or an online store?
+
+It matters equally, because in both cases the form or the button is where the sale happens. For a salon, a contractor or a coach, that is the booking link or quote form. For an online store, it is the product page, the cart and checkout. A Shopify store also depends on the theme and any apps you add, so test the theme as you have customized it, not as it looked in the demo.
+
+For a plain picture of what each kind of site needs to cover, see [what a service business website needs](https://marieglowstudio.com/blog/what-a-service-business-website-needs) and [small business website essentials](https://marieglowstudio.com/blog/small-business-website-essentials). Accessibility fits in naturally beside both lists, and it overlaps with other fixes, such as the ones in [website mistakes that hurt conversions](https://marieglowstudio.com/blog/website-mistakes-that-hurt-conversions).
+
+#### Where does Marie Glow Studio fit in?
+
+Marie Glow Studio builds mobile responsive websites in your brand colors and tests them before launch, and the choices that help accessibility, such as readable contrast, clear forms and simple navigation, are part of good design. A launch test is not a legal compliance certificate, though, and no designer can honestly give you one. The Website SEO Audit is also an SEO review, not an accessibility audit.
+
+If your site is due for a rebuild and you want these basics planned in from the start, you can see how [web design and development with Marie Glow Studio](https://marieglowstudio.com/web-design) works for product and service businesses, then ask about accessibility before you book.
+
+#### Frequently asked questions
+
+**Does a small business have to follow ADA website rules?**
+
+The ADA covers businesses open to the public, and the Department of Justice says that includes goods and services offered online. Its web guidance describes no exception based on business size. This is general information, not legal advice, so ask a lawyer about your own situation.
+
+**Is WCAG 2.1 AA a legal requirement for a private business website?**
+
+The DOJ does not name WCAG 2.1 AA as a required standard for private businesses, but it points to WCAG as helpful guidance. WCAG 2.1 Level AA is required for state and local government websites under a separate DOJ rule, which is why the two are often confused.
+
+**What is the easiest accessibility problem to fix first?**
+
+Start with the contact, quote or checkout form: give every field a visible label, make sure it works with the Tab key, and check that the text has enough contrast against its background. That protects the step where a visit becomes a sale or a booking.
 
 ### One Blog Post, Many Fresh Pins: How to Get More From a Single URL
 
