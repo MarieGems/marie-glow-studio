@@ -3282,9 +3282,96 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (125)
+## Blog posts (126)
 
 Index: https://marieglowstudio.com/blog/
+
+### Getting Traffic But No Sales? It Might Be a Keyword-Intent Mismatch
+
+URL: https://marieglowstudio.com/blog/getting-traffic-but-no-sales-it-might-be-a-keyword-intent-mismatch
+Topic: SEO and Search Visibility | Published: 2026-12-14
+
+Website traffic with no sales usually means visitors are searching for something other than what you sell. That is a keyword intent mismatch: your pages rank for research phrases, while buyers search with phrases that name a product or service. Fixing it means matching each page to the stage of the search, not chasing more visits.
+
+#### What is a keyword intent mismatch?
+
+A keyword intent mismatch happens when the reason behind a search does not match what your page offers. Every search has a purpose. Someone typing "how to clean a cast iron skillet" wants to learn, and someone typing "buy a 10 inch cast iron skillet" wants to purchase. If your page ranks for the first phrase but only sells the skillet, the visitor reads the answer and leaves, and your analytics shows a visit with no sale.
+
+This is why more traffic is not always the goal. Ten visits from people ready to buy can be worth more than a thousand from people who only wanted a quick answer.
+
+#### What are the four kinds of search intent?
+
+Search intent is usually sorted into four kinds: informational, commercial, transactional and navigational. The table shows what each one looks like for a product business and for a service business, and which page fits it. The example phrases are illustrations, not data.
+
+The four kinds of search intent and the page that fits each
+
+| Intent | What the searcher wants | Product example | Service example | Best page |
+
+| Informational | To learn something | how to clean a cast iron skillet | how much does a bathroom remodel cost | A helpful post with a clear next step |
+
+| Commercial | To compare before choosing | best cast iron skillet for a gas stove | bathroom remodeler reviews | A guide, comparison or collection page |
+
+| Transactional | To buy or book now | buy 10 inch cast iron skillet | bathroom remodeler near me | A product page, service page or booking page |
+
+| Navigational | To reach a specific site | your shop name | your business name | Your homepage |
+
+Most mismatches sit in the first row. A site that publishes many how to posts and few buyer pages collects informational visitors, and they are not wrong to leave.
+
+#### How can you tell which intent your traffic has?
+
+You can tell by reading the actual search phrases that bring visitors to each page. Google Search Console is free, and its Performance report lists the queries people searched, along with clicks, impressions and your average position. Check one page at a time, not the whole site.
+
+- Open the Performance report in Google Search Console and filter by one page, starting with your top traffic page.
+
+- Read the top ten queries for that page and label each one informational, commercial, transactional or navigational.
+
+- Ask what the page offers someone who typed that phrase. Does it answer the question, or does it only ask for a purchase?
+
+- Repeat for your three or four busiest pages and note which pages draw readers and which draw buyers.
+
+A small or new site may show only a few queries, because Search Console reports phrases that actually produced impressions. That is normal, and a short list is still useful. Your own sales data matters too: check which pages your buyers visited before they ordered or booked.
+
+#### Why do informational visitors rarely buy?
+
+Informational visitors rarely buy because they are early in their decision. They came with a question, got an answer and have no reason to act yet. That is not a failure of the post. It means the post needs a next step that suits someone who is still learning, such as a link to the matching product or service page, a short email signup, or a related guide.
+
+A post that ends with nothing leaves the reader nowhere to go. A post that ends with a relevant link keeps the door open for the day they are ready.
+
+#### How do you fix a keyword intent mismatch?
+
+Fix it by making sure a page exists for the buyer phrases you want, then connecting your research pages to it. Work through these in order:
+
+- Check that buyer pages exist. You need a product, collection or service page for each thing you sell, written with the phrase a buyer would type in its title, main heading and first paragraph.
+
+- Name the thing plainly. A page called "Our Collection" gives a search engine less to work with than "Soy Candle Gift Sets". The same applies to "Services" versus "Deck Building in Wichita".
+
+- Link research posts to buyer pages. Each informational post should point to the page that sells the related product or service, with a descriptive link, not "click here".
+
+- Keep the posts that bring readers. Do not delete a post that attracts the early stage audience. Give it a better next step.
+
+- Read results page by page. A site total hides the difference between a page that draws readers and one that draws buyers.
+
+Longer, more specific phrases often show clearer buying intent, which is why [long tail keywords](https://marieglowstudio.com/blog/long-tail-keywords-an-easy-seo-win-for-small-business-websites) help small sites. If you sell to people in your area, [local SEO for service businesses](https://marieglowstudio.com/blog/local-seo-for-service-businesses) covers the phrases that signal someone is ready to call.
+
+#### What if the intent matches and the sales still do not come?
+
+If the right people arrive and still do not buy, look past keywords at the page itself. Unclear pricing, weak product photos, missing trust signals, a slow mobile page or a confusing checkout can each stop a ready buyer. [Is your website costing you customers](https://marieglowstudio.com/blog/is-your-website-costing-you-customers) walks through these, and [how to write a blog post that actually ranks on Google](https://marieglowstudio.com/blog/how-to-write-a-blog-post-that-actually-ranks-on-google) shows how to build a post around the reader's real question.
+
+If you would rather have someone check, the Website SEO Audit reviews titles, headings, meta descriptions and internal links, along with technical and local checks, and ends with a written, prioritized fix list. You can [see what the Website SEO Audit covers](https://marieglowstudio.com/website-seo-audit). No audit can promise sales or a ranking, but it shows you which pages to fix first.
+
+#### Frequently asked questions
+
+**Why does my website get traffic but no sales?**
+
+The most common cause is a keyword intent mismatch: your pages rank for phrases people use to learn, while your offer suits people who are ready to buy. Check the queries behind each page in Google Search Console and compare them with what the page sells.
+
+**What are the four types of search intent?**
+
+Informational (the searcher wants to learn), commercial (comparing options), transactional (ready to buy or book) and navigational (looking for a specific site). Each needs a different kind of page.
+
+**Should I delete blog posts that get traffic but no sales?**
+
+Usually not. Informational posts attract people early in their decision. Add a relevant link to the matching product or service page and a simple next step instead of deleting the post.
 
 ### Does Your Small Business Website Need to Be ADA Accessible?
 
