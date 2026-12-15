@@ -3282,9 +3282,88 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (126)
+## Blog posts (127)
 
 Index: https://marieglowstudio.com/blog/
+
+### Why Your Emails Land in Spam: SPF, DKIM and DMARC in Plain English
+
+URL: https://marieglowstudio.com/blog/why-your-emails-land-in-spam-spf-dkim-and-dmarc-in-plain-english
+Topic: Email Marketing | Published: 2026-12-15
+
+Your emails land in spam when mailbox providers cannot confirm that a message really came from you. SPF, DKIM and DMARC are three records on your domain that prove it. Gmail and Yahoo expect SPF or DKIM from every sender and all three from bulk senders, so check your setup even if your list is small.
+
+#### What do SPF, DKIM and DMARC each do?
+
+SPF, DKIM and DMARC are three checks that a receiving mail server runs to decide whether a message is genuinely from your domain. You do not need to write code to understand them. Here is each one in plain English:
+
+- SPF (Sender Policy Framework) is a published list of the services allowed to send email for your domain. Google says your SPF record should include every sender for your domain, because messages from a service that is missing from it are more likely to be marked as spam.
+
+- DKIM (DomainKeys Identified Mail) is a digital signature added to each message. The receiving server uses it to check that the domain owner really sent the message and that it was not altered on the way.
+
+- DMARC (Domain-based Message Authentication, Reporting and Conformance) is a policy that tells receiving servers what to do with messages that fail SPF or DKIM, and it can send you reports about mail sent in your name. To pass, a message must pass SPF or DKIM, and the domain checked must match the domain in the From address.
+
+#### What do Gmail and Yahoo actually require?
+
+Both providers require SPF or DKIM from every sender, and they require SPF, DKIM and DMARC from bulk senders. The table below summarizes the rules as published on Google's sender guidelines page and Yahoo's sender requirements page. Both were checked directly for this post, and both can change, so read the current page before you rely on a detail.
+
+Sender requirements published by Google and Yahoo
+
+| Sender | Google (Gmail) | Yahoo |
+
+| Every sender | SPF or DKIM, a spam rate under 0.3%, and no impersonating Gmail From addresses | SPF or DKIM, a spam complaint rate under 0.3%, valid forward and reverse DNS for sending IPs |
+
+| Bulk sender | More than 5,000 messages a day to Gmail accounts: SPF, DKIM and DMARC, with the DMARC policy allowed to be none | A significant volume of mail, with no number given: SPF and DKIM, plus a valid DMARC policy of at least none |
+
+| Marketing email from a bulk sender | One click unsubscribe and a visible unsubscribe link in the message | A working list unsubscribe header that supports one click unsubscribe |
+
+Google adds that it recommends keeping your spam rate below 0.10%, and it says unauthenticated messages might be marked as spam or rejected. Google's requirements for 5,000 or more messages a day took effect on February 1, 2024, and Yahoo said enforcement would begin in February 2024. You can read the sources yourself: [Google's email sender guidelines](https://support.google.com/a/answer/81126) and [Yahoo's sender requirements and recommendations](https://senders.yahooinc.com/best-practices/).
+
+#### Do you need DMARC if you only send to a small list?
+
+Strictly, the DMARC requirement applies to bulk senders, and most small business lists are far smaller than 5,000 messages a day to Gmail. Setting it up anyway is still worth doing. Google says it recommends that you always set up SPF, DKIM and DMARC for your domains, and Yahoo strongly urges every sender to publish a DMARC policy.
+
+The starting policy is gentle. Google confirms a DMARC policy of none is enough to meet its bulk sender rule, which means it watches and reports without blocking anything. You can tighten it later, once reports show that all your real mail is passing.
+
+#### How do you check your own email setup?
+
+You check it by finding out which services send mail for your domain, confirming each one is authenticated and then testing a real message. Most small businesses do not touch these records often, because the email platform handles much of the work once you verify your domain. Google's guidance says that if you use an email service provider, you should verify that it authenticates your domain with SPF and DKIM. Follow these steps:
+
+- List every service that sends email as your business: your newsletter platform, your online store's order emails, your invoicing tool and your regular inbox.
+
+- Find each service's help page about authenticating or verifying your sending domain. It will give you records to add where your domain's DNS is managed, which is usually your domain registrar or hosting company.
+
+- Add the records and wait for the platform to confirm them.
+
+- Send a test message to your own Gmail address, open it, click More next to Reply, and choose Show original. The full header appears, which is where Gmail lists SPF, DKIM and DMARC as pass or fail.
+
+- Add a DMARC record with a policy of none and an address for reports, so you can see who is sending mail in your name.
+
+If something fails, the cause is often a service you forgot to include. Send from an address on your own domain, not a free Gmail address, because Google tells senders not to impersonate Gmail From addresses.
+
+#### Is authentication the only reason emails land in spam?
+
+No. Authentication proves who you are, but it does not make people want your email. Google says to send only to people who want to receive your messages, because they are less likely to report you as spam, and frequent spam reports can lower your domain's reputation over time. Make unsubscribing easy rather than hard, since a person who cannot leave will often press the spam button instead.
+
+That is why list habits matter as much as records. See [growing an email list from scratch](https://marieglowstudio.com/blog/growing-an-email-list-from-scratch) for how to collect people who want your emails, [how often to email your list](https://marieglowstudio.com/blog/how-often-should-you-actually-email-your-list) for a sensible rhythm, and [email marketing mistakes small businesses make](https://marieglowstudio.com/blog/email-marketing-mistakes-small-businesses-make) for the habits that raise complaints.
+
+#### What should you do if you are not sure where email fits?
+
+If you are not sure whether email is the weak link or whether people never reach it at all, look at the whole path before you fix one record. The Digital Strategy Roadmap follows a customer from your website and search results through Pinterest and email, notes where they stop, and gives you a written 90 day plan. You can [see the Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap). It will not set up your DNS records for you, but it shows whether email deserves your next hour.
+
+#### Frequently asked questions
+
+**Do I need SPF, DKIM and DMARC if I send a small newsletter?**
+
+Gmail and Yahoo require SPF or DKIM from every sender. DMARC is formally required only for bulk senders, which Google defines as more than 5,000 messages a day to Gmail accounts, but both providers recommend that every sender publish a DMARC policy.
+
+**What is the easiest way to check if my emails are authenticated?**
+
+Send a test message to your own Gmail address, open it, choose Show original from the More menu, and read the SPF, DKIM and DMARC results in the header. Your email platform may also show a domain verification status in its settings.
+
+**Does a DMARC policy of none block my email?**
+
+No. A policy of none only monitors and reports. Google confirms it is enough to meet its bulk sender rule, and you can tighten the policy later once your reports show that all your real mail passes.
 
 ### Getting Traffic But No Sales? It Might Be a Keyword-Intent Mismatch
 
@@ -6161,7 +6240,7 @@ SEO, AEO and GEO at a glance
 
 Google says its AI features are built on the same systems as regular Search, so SEO best practices still apply. In its 2026 guide, [Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), it says: "The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems."
 
-The same guide lists things you can skip for Google Search. You do not need special AI text files, new markup or Markdown pages, you do not need to chop your content into tiny pieces, and you do not need to rewrite pages just for AI systems. Structured data is not required either, though Google still recommends it as part of normal SEO. Its earlier page, [AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), says there are no additional requirements to appear in AI Overviews or AI Mode, and no need to create new machine-readable files, AI text files or markup.
+The same guide lists things you can skip for Google Search. You do not need special AI text files, new markup or Markdown pages, you do not need to chop your content into tiny pieces, and you do not need to rewrite pages just for AI systems. Structured data is not required either, though Google still recommends it as part of normal SEO. Google folded its earlier AI features page into this guide in December 2026, and the message is the same: there are no additional requirements to appear in AI Overviews or AI Mode, and no need to create new machine-readable files, AI text files or markup.
 
 What matters most, the guide says, is content people find unique, compelling and useful. Google says that will likely influence your presence in generative AI search over the long run more than any other suggestion in it, and it contrasts generic tips with first-hand experience.
 
@@ -6197,7 +6276,7 @@ When it comes to AI tools specifically, I focus on what you control, because you
 
 - Local signals, starting with a complete, accurate Google Business Profile. Google says Business Profiles can help products and services be visible in both AI responses and other Google Search results.
 
-- Monitoring how you appear. Google Search Console has a Generative AI performance report covering AI Overviews and AI Mode impressions, though it may be unavailable for a site with too few AI feature impressions. Bing Webmaster Tools has an AI Performance report, launched in public preview in February 2026, that shows how often your site is cited in Copilot and Bing AI summaries.
+- Monitoring how you appear. Google Search Console has a Generative AI performance report covering AI Overviews and AI Mode, with impressions and, since December 2026, clicks and click-through rate, though it may be unavailable for a site with too few AI feature impressions. Bing Webmaster Tools has an AI Performance report, launched in public preview in February 2026, that shows how often your site is cited in Copilot and Bing AI summaries.
 
 If you want a second set of eyes on all of this, the [Website SEO Audit](https://marieglowstudio.com/website-seo-audit) checks the technical basics, on-page SEO, local SEO and AI-search readiness (schema, FAQ structure and entity clarity), then hands you a prioritized fix list. If you would rather have the groundwork done for you, [SEO Foundations Setup](https://marieglowstudio.com/seo-foundations) covers the keyword map, titles, schema markup, Search Console and Bing setup, internal linking and Google Business Profile optimization for up to 10 pages.
 
@@ -6241,7 +6320,7 @@ Not for Google. Its guide lists rewriting content just for AI systems, creating 
 
 **How can I see whether AI features are showing my website?**
 
-Two tools can help. Google Search Console has a Generative AI performance report covering AI Overviews and AI Mode impressions, though it may be unavailable for a site with too few AI feature impressions. Bing Webmaster Tools has an AI Performance report, in public preview since February 2026, showing how often your site is cited in Copilot and Bing AI summaries. Treat both as a spot check. Bing notes that its report reflects citation patterns, not ranking or placement importance.
+Two tools can help. Google Search Console has a Generative AI performance report covering AI Overviews and AI Mode, with impressions and, since December 2026, clicks and click-through rate, though it may be unavailable for a site with too few AI feature impressions. Bing Webmaster Tools has an AI Performance report, in public preview since February 2026, showing how often your site is cited in Copilot and Bing AI summaries. Treat both as a spot check. Bing notes that its report reflects citation patterns, not ranking or placement importance.
 
 ### What the Heck Is Schema, and Does Your Website Actually Need It?
 
@@ -6310,7 +6389,7 @@ Search Engine Journal [reported](https://www.searchenginejournal.com/google-drop
 
 Schema sits in the overlap: it is one way to make a page clearer to machines, and none of the three depends on it. If those letters are a blur, my post on [SEO, AEO and GEO](https://marieglowstudio.com/blog/seo-vs-aeo-vs-geo) sorts them out first.
 
-Google's guide to [optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says structured data is not required for generative AI search and there is no special schema.org markup to add. It adds that keeping structured data as part of your overall SEO is a good idea, because it helps with eligibility for rich results. Google's [AI features page](https://developers.google.com/search/docs/appearance/ai-features) says much the same.
+Google's guide to [optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says structured data is not required for generative AI search and there is no special schema.org markup to add. It adds that keeping structured data as part of your overall SEO is a good idea, because it helps with eligibility for rich results. Google's earlier AI features page, now folded into that guide, said much the same.
 
 Microsoft's Bing sounds warmer about it. Krishna Madhavan wrote in October 2025 that schema "is a type of code that helps search engines and AI systems understand your content." That describes what schema does, and it is not a promise of any placement.
 
