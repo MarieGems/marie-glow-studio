@@ -3282,9 +3282,94 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (127)
+## Blog posts (128)
 
 Index: https://marieglowstudio.com/blog/
+
+### The Ecommerce Customer Journey: Mapping It for a Product-Based Business
+
+URL: https://marieglowstudio.com/blog/the-ecommerce-customer-journey-mapping-it-for-a-product-based-business
+Topic: Digital Strategy | Published: 2026-12-16
+
+An ecommerce customer journey is the path a shopper takes from first hearing about your product to buying it, and then to buying again. Mapping it in five stages, awareness, consideration, decision, retention and advocacy, shows where shoppers drop off, so you can fix the one leaky stage first instead of changing everything at once.
+
+#### What are the five stages of an ecommerce customer journey?
+
+The five stages are awareness, consideration, decision, retention and advocacy. Journey maps are commonly drawn in about five stages, and the names vary from source to source. [Shopify's own guide to customer journey maps](https://www.shopify.com/blog/customer-journey-map), for example, uses awareness, consideration, acquisition and service among its stage names. This post uses one version so you can apply it to a small shop today.
+
+The five stages, the shopper's question and where a small shop shows up
+
+| Stage | The shopper is asking | Where a small shop shows up |
+
+| Awareness | Who is this, and what do they sell? | Pinterest pins, search results, social posts, referrals |
+
+| Consideration | Is this right for me? | Product and collection pages, photos, descriptions, reviews |
+
+| Decision | Can I trust this, and is it easy to buy? | Cart, shipping information, checkout, payment options |
+
+| Retention | Will they take care of me after I buy? | Order emails, post purchase emails, a reason to return |
+
+| Advocacy | Would I tell someone else? | Reviews, referrals, shares, tagged photos |
+
+#### How do you map the journey for your own store?
+
+You map it by listing every place a shopper meets your business, then placing each one in a stage. You do not need a design tool. A page of paper with five columns is enough. Follow these steps:
+
+- Write the five stage names across the top of the page.
+
+- List every touchpoint you already have: your Pinterest account, your search listings, your homepage, each collection, product pages, the cart, order emails and your email list.
+
+- Place each touchpoint under the stage it belongs to.
+
+- For each one, write down what the shopper can do next. If the answer is nothing, you have found a dead end.
+
+- Mark the touchpoints where you have data and the ones where you are guessing, because a guess is the first thing to replace with a number.
+
+Most small shops find the same pattern once the page is filled in, and seeing it on paper is the point of the exercise. The early stages are crowded with effort, such as pins and social posts, and the later stages, especially retention, have almost nothing.
+
+#### How do you find where shoppers drop off?
+
+You find drop off by comparing one stage to the next using the numbers you already have. On Shopify, the admin has acquisition, behavior and sales reports, which show where visitors come from, which pages they view and what they buy. Pinterest's analytics shows how many people clicked through to your site, and Google Search Console shows which searches bring visitors to which pages. Your email platform shows who opens and clicks.
+
+Then read the gaps as a diagnosis. These are working rules for where to look, not guarantees:
+
+- Many visitors, few product page views. The traffic may be the wrong kind, or your landing pages do not lead anywhere. This is an awareness or search problem. See [getting traffic but no sales](https://marieglowstudio.com/blog/getting-traffic-but-no-sales-it-might-be-a-keyword-intent-mismatch).
+
+- Many product page views, few carts. Look at photos, descriptions, price clarity and reviews. [How to create product listings that convert](https://marieglowstudio.com/blog/how-to-create-product-listings-that-convert) covers the page itself.
+
+- Carts started but orders not finished. Look at shipping costs shown too late, extra checkout steps and missing trust signals. [Abandoned cart emails](https://marieglowstudio.com/blog/abandoned-cart-emails-what-actually-gets-customers-to-come-back) can win some of these shoppers back.
+
+- Few repeat buyers. The retention stage is thin. [Post purchase emails](https://marieglowstudio.com/blog/post-purchase-emails-what-to-send-after-someone-buys-beyond-the-receipt) are the usual first fix.
+
+- Few reviews or referrals. Nobody has been asked, or asking is awkward. A short request after delivery is the simplest start.
+
+#### Which stage should you fix first?
+
+Fix the stage closest to the sale that shows a clear leak, before you add more traffic at the top. If shoppers are leaving at the cart, sending more visitors to the same cart only loses more of them. A practical order is decision first, then consideration, then retention, and awareness last, unless your numbers point elsewhere.
+
+That order is a judgment call, not a law, and a store with almost no visitors has a different problem. Whatever you choose, change one stage at a time and give it enough time to show a result. [The 60 to 90 day rule](https://marieglowstudio.com/blog/the-60-to-90-day-rule-how-long-to-give-a-marketing-channel-before-you-judge-it) explains how long to wait before you judge a change.
+
+#### Is the journey different for a service business?
+
+Yes, the shape changes even though the idea is the same. A service business replaces checkout with an inquiry, a call or a booking, and trust carries more weight because the buyer cannot hold the result in advance. The stages become discovery, a service page, trust, an inquiry and a booking. [Customer journey for service businesses](https://marieglowstudio.com/blog/customer-journey-for-service-businesses) walks through that version.
+
+#### How can Marie Glow Studio help you map it?
+
+If you would rather not draw this map alone, the Digital Strategy Roadmap is built for it. Marie Glow Studio traces the route a customer takes through your site, your search listings, your Pinterest pins and your emails, points out the stage where people leave today, and hands you a written 90 day plan with priorities and a walkthrough. It suits a business that already has several pieces running and cannot tell which one deserves the next hour. You can [see the Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap), and [what a 90 day digital strategy roadmap actually looks like](https://marieglowstudio.com/blog/what-a-90-day-digital-strategy-roadmap-actually-looks-like) shows what the plan contains.
+
+#### Frequently asked questions
+
+**What are the stages of an ecommerce customer journey?**
+
+This post uses five: awareness, consideration, decision, retention and advocacy. Other guides name them differently, but each describes the path from first hearing about a product to buying and then recommending it.
+
+**How do I find where customers drop off in my online store?**
+
+Compare one stage to the next with the data you already have: your store reports for visits, product page views and orders, Pinterest analytics for click throughs, Google Search Console for search visits and your email platform for opens and clicks. The biggest drop between two stages shows where to look first.
+
+**Which stage of the customer journey should a small shop fix first?**
+
+Usually the stage closest to the sale that shows a clear leak, such as the cart or checkout. Adding more visitors above a leaky stage only loses more of them.
 
 ### Why Your Emails Land in Spam: SPF, DKIM and DMARC in Plain English
 
