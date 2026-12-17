@@ -3282,9 +3282,84 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (128)
+## Blog posts (129)
 
 Index: https://marieglowstudio.com/blog/
+
+### Pinterest Predicts: How a Small Business Can Borrow Trend Phrases Before They Peak
+
+URL: https://marieglowstudio.com/blog/pinterest-predicts-how-a-small-business-can-borrow-trend-phrases-before-they-peak
+Topic: Keywords and Getting Found | Published: 2026-12-17
+
+Pinterest Predicts is Pinterest's annual trend report, and a small business can use it by picking one or two trends that genuinely fit, confirming the phrases people search for, and publishing early. The trend names are a starting point. Your pin titles, descriptions and board names do the work of getting found.
+
+#### What is Pinterest Predicts, and why should a small business care?
+
+Pinterest Predicts is a report published once a year in which Pinterest names the trends it expects to grow in the year ahead. Each edition appears on the [Pinterest Predicts page on the Pinterest Business site](https://business.pinterest.com/pinterest-predicts/), with named trends shown as badges on example pins. A small business should care because the report shows, in Pinterest's own words, what the platform expects people to search for and save.
+
+Trend names change with every edition, so use whatever report is current when you read this. There is one honest caution: these are Pinterest's names for trends, and the exact phrases shoppers type may be different. A forecast is also not a promise, so treat the report as a list of ideas to test, not a guarantee that a trend will bring traffic to your pins.
+
+#### How do you pick the trends worth borrowing?
+
+Pick one or two trends that match what you honestly sell or do, and skip the rest. Choose trends that fit what you actually sell, because a forced pin looks out of place beside the rest of your account. Open the current report, shortlist anything close to your products or services, and run each one through these questions:
+
+- Does this connect to a product you already sell or a service you already offer?
+
+- Would your usual customer care about it, or is it for a different audience?
+
+- Can you show it truthfully with your own photos, products or work?
+
+- Can you make several pins about it, not just one?
+
+For example, a nail salon could find a beauty trend worth borrowing, while a plumber would have no honest reason to touch it. A home decor shop might look at a decor trend, and a skincare maker at a skincare one. Saying no to most trends is part of the method, and it keeps your account looking like one business with one point of view.
+
+#### How do you find the search phrases behind a trend?
+
+You find them with Pinterest's own free tools. The Pinterest Trends tool, available in a business account under Analyze performance, lets you search a keyword and see its popularity on a graph. Pinterest's help page says you can see whether a trend is seasonal, review its weekly, monthly and yearly change, and compare up to four keywords at once.
+
+- Type the trend name and two or three plainer versions of it into Pinterest Trends and compare them on the graph.
+
+- Keep the phrase that shows steady or rising interest in the region you selected in the tool, and drop the ones that look flat.
+
+- Type the phrase into the Pinterest search bar and write down the suggestions that appear under it.
+
+- Check the top results to see whether they are close to what you sell.
+
+If these steps are new, [how to use the Pinterest Trends tool to plan content](https://marieglowstudio.com/blog/how-to-use-the-pinterest-trends-tool-to-plan-content) walks through the tool, and [how to use Pinterest's search bar autocomplete for free keyword ideas](https://marieglowstudio.com/blog/how-to-use-pinterests-search-bar-autocomplete-for-free-keyword-ideas) covers the suggestions.
+
+#### Where do the trend phrases go on your pins?
+
+The phrase goes where Pinterest looks for meaning: the pin title, the pin description and the board name, written in natural sentences. Do not paste it into every field. Use it once, clearly, in each place, and keep the text sounding like a person wrote it. [Where to use keywords on Pinterest](https://marieglowstudio.com/blog/where-to-use-keywords-on-pinterest) shows each placement, and [Pinterest keyword research](https://marieglowstudio.com/blog/pinterest-keyword-research) explains how to choose between phrases.
+
+If the trend deserves its own space, create a board named for the phrase and add pins that match it. Link each pin to a page on your website that actually delivers what the pin shows, such as a collection page for a product trend or a service page for a service trend.
+
+#### When should you start publishing for a trend?
+
+Start well ahead of the season you are aiming at, because you cannot predict how fast any single pin will gain visibility. Marie Glow Studio's FAQ says some pins gain visibility quickly while others take weeks or months, depending on your account, niche, keywords and consistency. Pinterest Trends shows up to two years of history, so you can see when interest in a similar phrase began to build and when it peaked in earlier years.
+
+For seasonal events, Pinterest Trends also has Moments, which show how interest builds, peaks and cools over time. Plan your pins for the building phase, not the peak. [How long Pinterest SEO takes](https://marieglowstudio.com/blog/how-long-pinterest-seo-takes) explains what to expect, and why a steady plan beats a rush.
+
+#### What if none of the trends fit your business?
+
+If none of them fit, skip the report this year and keep building on the keywords you already know your customers use. A trend is a bonus layer on top of a sound foundation, not a replacement for one. Keep your pins on your core topics well described and consistent, and add a trend only when it genuinely belongs to your business.
+
+#### What if you want a second opinion on your keywords?
+
+A borrowed trend only helps when people can find the account behind it. The Pinterest SEO Audit reviews your profile, boards, keywords, existing pins, pin titles and descriptions and website connection, and ends with a ranked 30 day action plan. No audit or trend can guarantee traffic or sales. You can [see what the Pinterest SEO Audit includes](https://marieglowstudio.com/pinterest-audit) before you decide.
+
+#### Frequently asked questions
+
+**What is Pinterest Predicts?**
+
+Pinterest Predicts is Pinterest’s annual trend report, naming the trends Pinterest expects to grow in the year ahead. Check the Pinterest Business site for the current edition.
+
+**How many Pinterest Predicts trends should a small business use?**
+
+One or two that honestly fit what you sell or do. Pick trends that fit what you actually sell, since a forced pin looks out of place next to the rest of your account.
+
+**How can I check whether a trend phrase is really searched on Pinterest?**
+
+Search it in the Pinterest Trends tool in your business account, compare it with plainer versions of the phrase on the graph, then type it into the Pinterest search bar to see the suggestions and top results.
 
 ### The Ecommerce Customer Journey: Mapping It for a Product-Based Business
 
