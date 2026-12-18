@@ -3282,9 +3282,114 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (129)
+## Blog posts (130)
 
 Index: https://marieglowstudio.com/blog/
+
+### How to Write a One Page Brand Voice Guide You Will Actually Use
+
+URL: https://marieglowstudio.com/blog/how-to-write-a-one-page-brand-voice-guide-you-will-actually-use
+Topic: Branding and Launching | Published: 2026-12-18
+
+A brand voice guide is a one page reference that tells anyone writing for your business how it should sound. To define your brand voice, pick three to five adjectives, write what you are and are not for each one, add a few example phrases, and keep the whole thing short enough that people actually open it.
+
+Most small businesses do not need a forty page brand book. A shop owner writing her own product descriptions, a salon owner answering messages and a coach writing a newsletter all need one thing: a quick way to ask "does this sound like us?" before pressing publish. One page does that well. It also gives a freelancer, an assistant or a web designer a starting point, so you are not rewriting everything they send back.
+
+#### What is a brand voice, and why does a small business need it written down?
+
+Brand voice is the consistent personality your words have across your website, emails, captions, packaging and replies to customers. Tone is how that personality shifts with the moment: a thank you note sounds warmer than a shipping delay notice, but both should still sound like the same person wrote them.
+
+Writing the voice down matters because it drifts. When more than one person writes for the business, or when you are tired and answering messages at night, the words slowly stop matching. A website that sounds polished and emails that sound rushed make a business feel less steady, which works against the trust covered in [how to build brand trust online](https://marieglowstudio.com/blog/how-to-build-brand-trust-online). The guide is a small, cheap fix for that.
+
+#### How do you choose three to five voice words?
+
+Choose voice words by looking at writing you already have, then keeping only the adjectives that describe your best examples. Pull three pieces you are proud of, such as a product description, an email and a reply to a customer. Underline the adjectives a stranger would use to describe them, then work through a short list.
+
+- Start with ten or so words, such as warm, direct, playful, calm, expert and plain spoken.
+
+- Cross out any word a competitor could claim just as easily. "Professional" and "quality" fit nearly everyone, so they tell a writer nothing.
+
+- Cross out words you would not actually write. If you never joke with customers, "funny" goes.
+
+- Keep three to five. With more than five, nobody remembers them.
+
+Pick words that pull in a direction. "Warm but direct" tells a writer more than "friendly and nice," because it says where to land when the two pull against each other.
+
+#### What goes in a "we are, we are not" chart?
+
+The chart has one row for each voice word, with one column for what the word means in practice and one for what it does not mean. The second column is the useful one, because every voice word goes wrong in a predictable way: warm turns syrupy, direct turns blunt, expert turns stiff. Naming the misstep gives a writer a guardrail.
+
+A sample chart. Swap in your own words.
+
+| Voice word | We are | We are not |
+
+| Warm | Friendly, uses "you" and "we," says thank you plainly | Gushing, overly casual, full of exclamation points |
+
+| Direct | Answers in the first sentence and states prices and timelines | Curt, pushy, or vague about the details |
+
+| Expert | Explains in plain words and says what depends on the situation | Jargon heavy or promising guaranteed results |
+
+The chart for a candle shop will not look like the one for a contractor or a tax preparer, and that is the point. Your chart should describe your customers and your own way of talking, not a generic ideal.
+
+#### How do you turn the chart into example phrases?
+
+Add two or three real sentences per voice word that you would say, and one or two you would never say. Example phrases are what make a chart usable. An adjective leaves room for interpretation, while a sentence can be copied, adapted or compared against.
+
+- A shop might write: "Your order ships within two business days." It would not write: "Get ready to be obsessed!"
+
+- A service business might write: "Send us a few details about the room and we will reply with a quote." It would not write: "Contact us today for premium solutions."
+
+Those two pairs are illustrations, not rules. Use sentences from your own emails and pages, and mark the ones that sound most like you. Also list the words you use for your own things, such as client or customer, appointment or session, order or purchase. A short "words we use and words we avoid" list prevents the small inconsistencies that readers pick up on without knowing why.
+
+#### What does a one page brand voice guide include?
+
+A one page guide holds seven short parts, in this order, and nothing else. If it spills onto a second page, cut the least useful part instead of shrinking the font.
+
+- One sentence on who you write for and what they need from you.
+
+- Your three to five voice words.
+
+- The we are, we are not chart.
+
+- Example phrases for each word.
+
+- Words you use and words you avoid.
+
+- Mechanics: capital letters, contractions, how you sign off, and how you feel about exclamation points.
+
+- One before and after sample sentence from your own writing.
+
+Keep it where you write, such as the top of the document you draft captions in or a pinned note on your phone, and send it to anyone who writes for you. A guide stored in a folder you never open does no work.
+
+A voice guide tells you how to sound. It does not tell you what to say first on a page, which is a separate skill covered in [website copy that converts](https://marieglowstudio.com/blog/website-copy-that-converts-how-to-write-site-copy-like-a-conversion-copywriter).
+
+#### How do you test whether the guide works?
+
+Test it by writing something new with only the guide open, then having someone else try the same task. Choose a plain job, such as a product description, an appointment confirmation or a [Pinterest pin description](https://marieglowstudio.com/blog/write-pinterest-descriptions). Read the result aloud and listen for any sentence that belongs in the "we are not" column.
+
+Then hand the guide and the same task to a second person. If their draft lands close to yours, the guide is working. If it does not, the example phrases are usually too thin, so add more of them before you touch the voice words.
+
+#### How does a voice guide differ for a shop and a service business?
+
+The guide has the same shape for both, but the voice shows up in different places. A product business uses it in product titles and descriptions, packaging inserts, shipping emails and pin descriptions. A service business uses it on service pages, in quote and booking confirmations, in reminders and in replies to inquiries, where a customer is deciding whether to trust a person with their home, their appearance or their money.
+
+That difference changes which example phrases you write first. A shop owner should start with product descriptions and order emails. A salon, contractor or coach should start with the inquiry reply and the booking confirmation, because those are the moments a stranger decides to book. Neither one needs more than a single page.
+
+#### When should you update your brand voice guide?
+
+Review it once a year, or when something real changes, such as a new service, a new audience, a rebrand or a new person writing for you. Do not rewrite it because you are tired of it. A voice customers recognize builds slowly, and consistency is the whole point.
+
+Keep the guide next to your visual identity. A style guide covers how the brand looks, including the palette in [how to choose brand colors for a small business](https://marieglowstudio.com/blog/how-to-choose-brand-colors-for-a-small-business-without-guessing), and a voice guide covers how it sounds. If you are building a brand and a website together, the [Complete Website and Brand Identity package](https://marieglowstudio.com/complete-website-package) covers the visual side with a custom primary logo, a color palette, recommended fonts and a style guide, and a short voice guide is a natural companion to it. For the bigger picture on why the pieces should match, read [why cohesive branding matters for small businesses](https://marieglowstudio.com/blog/why-cohesive-branding-matters-for-small-businesses).
+
+#### Frequently asked questions
+
+**How long should a brand voice guide be?**
+
+One page is enough for a small business. It needs your voice words, a we are and we are not chart, example phrases, a short list of words you use and avoid, and a few mechanics such as how you sign off emails.
+
+**Do I need a brand voice guide if I am the only person writing for my business?**
+
+It still helps. A written guide keeps your website, emails and captions sounding the same when you are tired or in a hurry, and it gives a future freelancer or assistant a place to start.
 
 ### Pinterest Predicts: How a Small Business Can Borrow Trend Phrases Before They Peak
 
