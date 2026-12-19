@@ -3282,9 +3282,114 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (130)
+## Blog posts (131)
 
 Index: https://marieglowstudio.com/blog/
+
+### Pinterest Video Pins for Small Businesses: Specs, Length, and What to Film
+
+URL: https://marieglowstudio.com/blog/pinterest-video-pins-for-small-businesses-specs-length-and-what-to-film
+Topic: Pinterest Setup, Pins and Strategy | Published: 2026-12-19
+
+Pinterest video pins for small business work best as short vertical or square clips, saved as MP4, MOV or M4V, that show one useful thing in the first seconds. Pinterest's spec guide allows files from 4 seconds up to 15 minutes, but a short, clear clip is easier to make and easier to watch.
+
+You do not need a studio or an editing course. A phone, daylight and one idea per clip are enough to start. This guide covers the file specs, a sensible length, what a shop or a service business can film from work it already does, and how to fill in the title, description and link so the video can be found in search.
+
+#### What file specs does a Pinterest video pin need?
+
+A standard Pinterest video pin needs a common video file, a supported shape and a file under the size limit. The figures below come from the video specs in Pinterest's product specs help page, which covers standard width video.
+
+Standard video specs listed by Pinterest
+
+| Spec | What Pinterest lists |
+
+| File type | MP4, MOV or M4V |
+
+| Encoding | H.264 or H.265 |
+
+| File size | Up to 2 GB |
+
+| Length | Minimum 4 seconds, maximum 15 minutes |
+
+| Shape | Square (1:1) or vertical (2:3, 4:5 or 9:16) recommended |
+
+| Title | Up to 100 characters, and the first 40 may be all that shows in a feed |
+
+Pinterest changes its help pages from time to time, and other guides quote different limits, so check the current page before you build a batch of videos. The shape deserves the most attention, because Pinterest recommends square or vertical video.
+
+#### How long should a Pinterest video pin be?
+
+For most small businesses, a good length is somewhere between 6 and 15 seconds. That range is Pinterest's own recommendation for video ads, and the same logic applies to organic video: the shorter the clip, the less you need to plan, and the more likely it is that someone sees the point before scrolling on.
+
+The 15 minute maximum exists, but it is a ceiling and not a target. If you have a longer how to video, publish it where people go for longer videos, then make a few short clips from it for Pinterest. Each clip can link back to the full post or page.
+
+#### What should a small business film for Pinterest?
+
+Film the work you already do, one step at a time. Pinterest is a search engine, so people use it to find ideas and answers, and a short clip that answers one question fits better than a clip that tries to show everything.
+
+- A product in use. Show the item doing its job, such as a planner being filled in, a mug on a desk or a print being pressed.
+
+- A process. Packing an order, preparing a batch or setting up a flat lay lets people see how the thing comes together.
+
+- A quick how to. One tip a customer asks about often, shown in under 15 seconds.
+
+- A before and after. This suits service businesses such as a salon, a cleaner or a contractor, where the result is visible. Only use real work, and only with the client's permission.
+
+- A walkthrough. A scroll through a page, a tour of a single product collection or a look at one section of a guide.
+
+If your pin ideas keep running dry, the [Pinterest content calendar](https://marieglowstudio.com/blog/pinterest-content-calendar) guide gives you a way to plan a month of topics, and a video can be the format for any one of them.
+
+#### How do you make a video pin work with the sound off?
+
+Add on-screen text so the video makes sense without sound. Many guides advise this because people often browse in public or with the volume down, and a clip that depends on a voiceover loses those viewers.
+
+- Put a short text line in the first second that says what the video shows.
+
+- Keep each text line on screen long enough to read twice.
+
+- Use large type with strong contrast, and check it on your phone before you upload.
+
+The same rules from [how to design Pinterest pins](https://marieglowstudio.com/blog/how-to-design-pinterest-pins) apply here: one message, readable at a glance, and consistent with your brand colors.
+
+#### How do you write the title, description and link for a video pin?
+
+Write them the same way you would for an image pin. Search depends on the words you give Pinterest, so the title, description and board are what connect your video to the people searching.
+
+- Open the title with the phrase a person would type, such as the product or the question. Follow the approach in [SEO friendly Pinterest pin titles](https://marieglowstudio.com/blog/seo-friendly-pinterest-pin-titles).
+
+- Write the description in plain sentences that name the topic and what the viewer will see. [Writing Pinterest descriptions](https://marieglowstudio.com/blog/write-pinterest-descriptions) covers the structure.
+
+- Link to the page that matches the video, such as the product page, the booking page or the blog post, not just your homepage.
+
+- Choose the board that fits the topic.
+
+#### How do you upload a video pin?
+
+On desktop, log in, choose Create, then Create Pin, and upload your video. Pinterest's help page lists the same steps for a business account, where you may need to open the menu first to find Create.
+
+- Upload the video file.
+
+- Add the title, the description and the destination link.
+
+- Choose a board.
+
+- Edit if needed, then publish.
+
+#### Do you need video pins at all?
+
+No. Video pins are one format, not a requirement, and nothing here promises that video will bring more traffic than image pins. Plenty of businesses get steady results from well written image pins. Try video as an extra when you already have footage, such as clips from packing orders or finishing a project, and judge it over a few weeks with your own numbers. If you are deciding between formats, [when to use an Idea Pin versus a standard Pin](https://marieglowstudio.com/blog/when-to-use-an-idea-pin-vs-a-standard-pin-for-your-business) walks through the choice, and [why Pinterest rewards new images](https://marieglowstudio.com/blog/fresh-pins-vs-reused-images-why-pinterest-rewards-newness) explains why a fresh video of an old topic can still help.
+
+If you would rather hand the monthly pin work to someone else, [Monthly Pinterest Management](https://marieglowstudio.com/pinterest-management) includes custom branded pin graphics with SEO titles and descriptions, scheduling, a monthly analytics review and no minimum commitment.
+
+#### Frequently asked questions
+
+**What file types does a Pinterest video pin accept?**
+
+Pinterest lists MP4, MOV and M4V for standard video, with H.264 or H.265 encoding and a file size up to 2 GB. Check the current Pinterest help page before you upload, because specs can change.
+
+**How long should a Pinterest video pin be for a small business?**
+
+Pinterest allows 4 seconds to 15 minutes, and recommends 6 to 15 seconds for video ads. Short clips of about that length are easier to make and quicker to understand.
 
 ### How to Write a One Page Brand Voice Guide You Will Actually Use
 
