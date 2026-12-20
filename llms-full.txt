@@ -3282,9 +3282,92 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (131)
+## Blog posts (132)
 
 Index: https://marieglowstudio.com/blog/
+
+### One Page Website or a Shopify Store: Which One Does Your Business Need?
+
+URL: https://marieglowstudio.com/blog/one-page-website-or-a-shopify-store-which-one-does-your-business-need
+Topic: Shopify and Web Design | Published: 2026-12-20
+
+A one page website is enough when your business has one main offer and one main action, such as booking a call, requesting a quote or joining a list. A Shopify store fits when customers browse a catalog, add items to a cart and check out online. The deciding question is what your visitor needs to do.
+
+Owners often ask this as a money question, but price is the smaller part. The bigger risk is picking a site that cannot do the one job your customers came for. A page that cannot take a payment will frustrate a shopper with a full cart, and a full store can bury a visitor who only wanted to ask for a quote.
+
+#### What can a one page website do well?
+
+A one page website introduces your business, shows your offers, builds trust and gives people one clear way to contact you or book. Everything sits on a single scrolling page, so a visitor never has to hunt through a menu.
+
+That shape suits a service business especially well. A salon, a coach, a photographer or a home service company can fit its services, a few real photos, reviews, a short About section and a booking link or quote form on one page. It also suits a business that sells a single offer, such as a course, a workshop or one signature product, and a shop that wants a simple home base while the catalog lives somewhere else.
+
+The Marie Glow Studio [Website Starter](https://marieglowstudio.com/website-starter) is built on this idea. It is a mobile friendly single page, designed around your brand, and a service business can connect it to an existing booking tool, quote form or phone number.
+
+#### What does a Shopify store do that a one page site cannot?
+
+A Shopify store lets customers browse many products, add them to a cart, pay and receive an order confirmation, all on your own site. A one page website has none of that built in. If a shopper needs to choose sizes or colors, compare items or buy more than one thing at once, you need a store.
+
+- Product pages with photos, descriptions and options
+
+- A cart and checkout
+
+- Collections that group products so shoppers can browse
+
+- Inventory and order management
+
+The tradeoff is that a store is a larger project: more pages, more photos, more descriptions and more to maintain. If you only sell a handful of items, that overhead may not earn its keep yet. If you are weighing platforms before choosing, [Shopify vs WordPress vs Squarespace](https://marieglowstudio.com/blog/shopify-vs-wordpress-vs-squarespace-which-fits-your-small-business) compares the options.
+
+#### How do you decide between a one page website and a Shopify store?
+
+Start with what a customer does right before they pay you. If the answer is "buy now" from a catalog, choose a store. If the answer is "contact me, book a time or ask a question," a one page website usually covers it.
+
+One page website or Shopify store, side by side
+
+| Question | One page website | Shopify store |
+
+| Do customers buy on the site? | No, they contact you or book | Yes, with a cart and checkout |
+
+| How many offers? | One main offer, or a short list | A catalog of products |
+
+| Best fit | Lead generation and single offer businesses | Shops selling physical or digital products |
+
+| Upkeep | Light, a few edits now and then | Ongoing, as products and stock change |
+
+If you are still unsure, the [one page website vs Shopify store comparison](https://marieglowstudio.com/compare/one-page-website-vs-shopify-store) sets the two Marie Glow Studio options next to each other, with timelines and what each includes.
+
+#### What does each option cost and how long does it take?
+
+The two Marie Glow Studio options sit at different ends of the range. The Website Starter costs $249 one time, and the five business day delivery clock starts once your intake is complete. The Complete Website and Brand Identity package costs $1,497 one time, runs about two to three weeks depending on when your product images and content arrive, and builds a Shopify store for an online shop or a custom coded site for a service business.
+
+Shopify's own monthly plan fees are separate from any build cost, and they change, so check Shopify's current pricing page before you budget. [Shopify pricing explained](https://marieglowstudio.com/blog/shopify-pricing-explained-monthly-plans-vs-what-a-custom-build-actually-costs) breaks down monthly plans against a custom build, and [what a small business website costs](https://marieglowstudio.com/blog/how-much-does-a-small-business-website-cost) looks at the wider picture.
+
+#### Can a one page website grow into a bigger site later?
+
+Yes. A one page site is a sensible first step, not a dead end. If you start with the Website Starter and later need a cart and product pages, upgrading within 6 months credits $100 of what you paid toward the Complete Package. Extra pages can also be added to the Starter for $79 each if you need a few more pages but not a store.
+
+Starting small has a practical benefit: it gets a real site live while you learn what customers ask for. If every inquiry is about buying, that tells you it is time for a store. If most inquiries are bookings, you may never need one.
+
+#### Which one fits a service business, and which fits a product shop?
+
+A service business usually does well with a one page website, and a product shop with more than a few items usually needs a store. A contractor whose customers ask for quotes, or a coach who books discovery calls, has no need for a cart. A shop with twenty candles in three scents does.
+
+There are in between cases. A maker who sells three products and wants to start quickly can begin with a one page site that links to an existing sales channel, then move to a store when the catalog grows. A service business that also sells a few packaged products may want a store with a booking link added. When a site has to do both, the custom coded Complete Package for service businesses can be wired to your booking or scheduling tool, so ask before assuming you must choose one or the other.
+
+For what a service site needs on the page itself, read [what a service business website needs](https://marieglowstudio.com/blog/what-a-service-business-website-needs), and for the checklist that applies to either type, see [small business website essentials](https://marieglowstudio.com/blog/small-business-website-essentials).
+
+#### What should you do next?
+
+Write down the one action you most want a visitor to take, then pick the site that makes that action easiest. If it is "contact me" or "book," look at the [Website Starter](https://marieglowstudio.com/website-starter). If it is "buy from my catalog," look at a store build. Neither choice is permanent, and neither guarantees traffic or sales on its own. Visitors still need to find the site, which is where search and Pinterest come in.
+
+#### Frequently asked questions
+
+**Can a one page website sell products?**
+
+Not with the Marie Glow Studio Website Starter, which is a static one page site and not a store. If customers need a cart and checkout, a Shopify build such as the Complete Website and Brand Identity package is the better fit.
+
+**Is a one page website enough for a service business?**
+
+Often yes. A service business can fit its services, photos, reviews and a booking link or quote form on one page, as long as the main goal is for visitors to contact or book.
 
 ### Pinterest Video Pins for Small Businesses: Specs, Length, and What to Film
 
