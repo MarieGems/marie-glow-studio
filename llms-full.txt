@@ -3282,9 +3282,100 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (132)
+## Blog posts (133)
 
 Index: https://marieglowstudio.com/blog/
+
+### Core Web Vitals Explained: Why Website Speed Affects Your Google Ranking
+
+URL: https://marieglowstudio.com/blog/core-web-vitals-explained-why-website-speed-affects-your-google-ranking
+Topic: SEO and Search Visibility | Published: 2026-12-21
+
+Core Web Vitals are three measurements of how a page feels to a real visitor: how fast the main content loads, how quickly the page responds to a tap, and how steady the layout stays. Google recommends good scores for search success, and a slow page can lose visitors before they read a word.
+
+You do not have to read a developer manual to act on this. The three numbers are specific, the free tools that report them are easy to find, and most of the common fixes for a small business site are about images, add ons and layout rather than code. This guide explains each measure in plain words and what to do about it.
+
+#### What are Core Web Vitals?
+
+Core Web Vitals are a set of metrics that measure real world user experience for loading performance, interactivity and visual stability. Google's documentation names three of them and gives a target for each.
+
+The three Core Web Vitals and Google's targets
+
+| Metric | What it measures | Target |
+
+| Largest Contentful Paint (LCP) | Loading: how long until the main content appears | Within 2.5 seconds |
+
+| Interaction to Next Paint (INP) | Responsiveness: how quickly the page reacts to a tap or click | Under 200 milliseconds |
+
+| Cumulative Layout Shift (CLS) | Visual stability: how much the page jumps around while loading | Under 0.1 |
+
+Google and the web.dev guidance add that a good threshold to measure is the 75th percentile of page loads, split across mobile and desktop. In plain terms, a page should meet the targets for most of its visitors, not only on your own fast connection.
+
+#### Does website speed affect your Google ranking?
+
+It can, but speed is one input among many. Google says it highly recommends good Core Web Vitals for success in Search and that this aligns with what its core ranking systems seek to reward. Core Web Vitals became part of Google's page experience signals in 2021.
+
+Notice what that does not say. Nobody outside Google can promise that moving a score from poor to good will lift a specific page by a specific number of places, and a fast page with weak content will not beat a useful page that is a little slow. Relevant, helpful content still matters first. Where speed does pay off reliably is with visitors: a page that stalls, jumps or ignores a tap is easy to leave. For the broader reasons a site may not show up at all, see [why your website is not on Google](https://marieglowstudio.com/blog/why-your-website-is-not-on-google).
+
+#### What is Largest Contentful Paint, and how do you improve it?
+
+Largest Contentful Paint is the time until the biggest visible item, usually a hero photo or a large headline, finishes loading. Aim for 2.5 seconds or less. On small business sites, a large photo is the most common reason it runs long.
+
+- Resize photos to the size they are shown, instead of uploading a full camera original.
+
+- Save photos in a compressed format, and keep the top of the page to one main image.
+
+- Remove sliders, auto playing videos and heavy animations from the first screen.
+
+- Ask your host or builder whether pages are served quickly, since a slow server delays everything.
+
+#### What is Interaction to Next Paint, and how do you improve it?
+
+Interaction to Next Paint measures how long the page takes to visibly respond after someone taps, clicks or types. Aim for under 200 milliseconds. Pages tend to feel sluggish when too many scripts compete for the browser's attention.
+
+The practical fix is to carry fewer extras. Each chat widget, pop up tool, tracking script and plugin adds code the visitor's phone has to run. List what is installed on your site, remove anything you do not use, and ask whether each remaining tool earns its place. A site built with fewer moving parts has fewer chances to slow down, which is one reason the Marie Glow Studio Website Starter is delivered as static files.
+
+#### What is Cumulative Layout Shift, and how do you improve it?
+
+Cumulative Layout Shift measures how much the page jumps while it loads, such as a button that moves just as you tap it. Aim for a score under 0.1. The usual causes are simple and fixable.
+
+- Images and videos without set dimensions, so the page does not know how much room to leave.
+
+- Banners, cookie notices or ads that slide in at the top and push content down.
+
+- Fonts that swap in late and change the size of the text.
+
+If you use a site builder or Shopify, choose a theme that sets image sizes properly and hold back on late loading bars and pop ups. This is also a mobile concern: shifting layouts are most annoying on a small screen, where one jump can send a visitor to the wrong button.
+
+#### How do you check your own Core Web Vitals?
+
+Open the Core Web Vitals report in Google Search Console, which Google points site owners to for measuring and monitoring these numbers, and run your main pages through Google's PageSpeed Insights test. Start with the pages that matter most to your business: the homepage, your top service or product page and your booking or checkout page.
+
+- Check the report for pages marked as needing improvement or poor.
+
+- Look at which of the three measures is failing before you change anything.
+
+- Fix one issue, such as the oversized hero photo, then test the same page again.
+
+- Test on your phone, not only your laptop, because many of your visitors will be on a phone.
+
+Search Console reports on pages that have enough real visitor data, so a new or low traffic site may show little there. In that case, rely on a spot test and the plain rules above. If you are not sure what to look at first, a [check for signs your website is costing you customers](https://marieglowstudio.com/blog/is-your-website-costing-you-customers) pairs well with this one.
+
+#### Do you need a developer to fix Core Web Vitals?
+
+For many small business sites, no. Resizing photos, removing unused apps and plugins, and choosing a cleaner theme are jobs a site owner can do. A developer helps when the cause sits in the theme code, hosting or heavy third party scripts, or when you simply want it done and verified.
+
+Speed is one part of the technical check in the [Website SEO Audit](https://marieglowstudio.com/website-seo-audit), which reviews speed, mobile usability, indexing, broken links, the sitemap and robots.txt, and then gives you a written, prioritized fix list. It does not implement the fixes, and no audit can guarantee rankings. Pair it with the basics in [SEO vs AEO vs GEO](https://marieglowstudio.com/blog/seo-vs-aeo-vs-geo) and the on page work in [how to write a blog post that actually ranks on Google](https://marieglowstudio.com/blog/how-to-write-a-blog-post-that-actually-ranks-on-google).
+
+#### Frequently asked questions
+
+**What are the Core Web Vitals thresholds?**
+
+Google lists a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint under 200 milliseconds and a Cumulative Layout Shift under 0.1. A good threshold to measure is the 75th percentile of page loads.
+
+**Where can a small business check Core Web Vitals?**
+
+The Core Web Vitals report in Google Search Console shows pages with enough visitor data, and Google PageSpeed Insights tests a single page on demand. Check your homepage, top service or product page and booking or checkout page first.
 
 ### One Page Website or a Shopify Store: Which One Does Your Business Need?
 
