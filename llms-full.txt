@@ -3282,9 +3282,112 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (134)
+## Blog posts (135)
 
 Index: https://marieglowstudio.com/blog/
+
+### Shopify Collection Page SEO: Titles, Descriptions and Links That Help Shoppers Find You
+
+URL: https://marieglowstudio.com/blog/shopify-collection-page-seo-titles-descriptions-and-links-that-help-shoppers-find-you
+Topic: Shopify and Web Design | Published: 2026-12-23
+
+Shopify collection page SEO comes down to three fields and a few links. The collection title becomes the page heading, the description speaks to shoppers on the page, and the search engine listing is a separate title and description that appear in search results. Each one has its own job.
+
+#### Why do collection pages matter for a small Shopify store?
+
+A collection page is the page that matches a category search, such as a shopper typing "teacher tumblers" instead of the name of one product. A product page answers a question about one item. A collection page answers a question about a group of items, which is often the first question a new shopper asks.
+
+That makes collections some of the most useful pages on a store, and also some of the most neglected. Many stores leave the title as a working label, leave the description empty and let the page go out as a grid of products with no words around it. Search engines then have very little to read, and a shopper arriving from search has no sentence telling them they are in the right place.
+
+This is the same idea behind general [Shopify SEO for small business owners](https://marieglowstudio.com/blog/shopify-seo-for-small-businesses): decide who is searching, then make sure each page says so in plain words.
+
+#### How should you write a Shopify collection title?
+
+Write the collection title as the plain-language name a shopper would type. Shopify's help center explains that the title you enter for a product, collection, page or blog post is used to generate the H1, the main heading at the top of the page, and it recommends including your main keywords in it in natural, readable words.
+
+That means an internal working name does not help. "Fall Drop 2" tells a search engine nothing. "Fall Teacher Gifts" tells a search engine and a shopper exactly what is on the page. A shop that sells teacher themed, book club themed and holiday themed products, such as [Marie Gems](https://mariegems.com), has an easy test: could a stranger guess what is in the collection from the title alone?
+
+- Use the words a shopper would search, not the words you use internally.
+
+- Put the most important word first, then add a qualifier if the category is broad.
+
+- Keep one collection to one clear idea, so the title can be specific.
+
+- Do not repeat the same keyword phrase across ten collections. Each title should be unique.
+
+#### What is the difference between the collection description and the search engine listing?
+
+The collection description is the text shoppers read on the page, and the search engine listing is the title and meta description that appear in search results. They are two separate fields, and filling in only one leaves the other doing a poor job.
+
+Where each collection field appears and what it does
+
+| Field | Where it shows | Its job |
+
+| Collection title | The page heading, and the starting point for the search listing | Name the category in words a shopper would type |
+
+| Collection description | On the collection page itself | Tell a shopper they are in the right place and help them choose |
+
+| Search engine listing title | The clickable link in search results | Earn the click with a clear, unique title |
+
+| Search engine listing description | The short text under the link in search results | Say what the shopper will find if they click |
+
+Shopify's help center says the page title can hold up to 70 characters, but suggests keeping it to 60 or fewer so search engines do not shorten it. It recommends about 160 characters for the meta description, and it notes that the meta description can be set for collection pages as well as product pages, pages and blog posts. In Shopify you edit these in the search engine listing preview section of the collection.
+
+#### How long should a collection description be?
+
+A collection description should be short and useful: two to four sentences that say what the collection is, who it suits and how to choose. A short helpful description tends to read better than a long block of repeated keywords, and Shopify's own guidance asks for readable, natural phrases rather than keyword lists.
+
+Think of it as the sentence a good shop assistant would say at the door of that section. "These are gifts for teachers at every price point, from small thank you items to end of year presents" does more for a shopper than a paragraph that repeats "teacher gifts" six times. The first version also gives a search engine a clear statement of what the page is about, which is the real purpose of the words.
+
+Put the description above the product grid, where a shopper sees it, and write it once per collection. Copying the same text onto several collections makes the pages harder to tell apart for both shoppers and search engines.
+
+#### Which links should a collection page carry?
+
+A collection page should link to its products, to a few related collections and, where it helps a shopper choose, to one guide or blog post. The products link themselves because Shopify builds the grid. The other links are the ones you add on purpose.
+
+- Related collections. A shopper looking at a collection of tumblers may also want a collection of gift sets. A short line in the description with a descriptive link covers it.
+
+- A guide that helps a decision. If you have a post on choosing between options, link to it from the collection with words that describe the post, not "click here".
+
+- The navigation menu. A collection that is not in a menu or linked from anywhere is hard for shoppers and search engines to reach.
+
+Shopify also lets you set alt text on a collection's featured image, which describes the image for shoppers who use screen readers and gives search engines a little more context. Describe what is actually in the image in plain words.
+
+#### What can you check in ten minutes?
+
+You can check a collection page in ten minutes by reading five things in order. Open one collection and work through the list below, then repeat it on your three most important collections.
+
+- Does the title read like something a shopper would type?
+
+- Is there a description above the grid that says what the collection is and who it is for?
+
+- Does the search engine listing have its own title and its own description, written for the results page?
+
+- Does the page link to at least one related collection or guide with a descriptive anchor?
+
+- Is the collection linked from your menu or another page, so shoppers can reach it?
+
+None of this guarantees a ranking or a sale. Search results depend on competition, on how long the store has existed and on many other things a single page cannot control. What you can control is whether each collection page is clear, unique and easy to reach, which is the part a search engine can actually read.
+
+#### Where does Marie Glow Studio help with this?
+
+Collection structure is part of how a store is built, so it is easiest to get right at the start. The Complete Website and Brand Identity package covers product and collection organization for up to 20 items on a Shopify store, along with the homepage, navigation and essential pages. If you want help with how the pages are set up, the [web design and development service](https://marieglowstudio.com/web-design) is the place to start, and the [Complete Website Package](https://marieglowstudio.com/complete-website-package) page lists what is included.
+
+If your store already exists, the [Shopify store optimization checklist](https://marieglowstudio.com/blog/shopify-store-optimization-checklist) is a good second read, and [product descriptions that help increase sales](https://marieglowstudio.com/blog/product-descriptions-that-help-increase-sales) covers the page that sits one level below the collection.
+
+#### Frequently asked questions
+
+**Does every Shopify collection need its own search engine listing description?**
+
+It is worth writing one for each collection that matters to you. Shopify lets you set a meta description on collection pages, and a unique description written for the results page usually reads better than one that is pulled in automatically.
+
+**Is the Shopify collection description the same as the meta description?**
+
+No. The collection description is the text shoppers read on the page. The meta description is part of the search engine listing and appears under your link in search results. They are separate fields with separate jobs.
+
+**How many characters should a Shopify collection page title be?**
+
+Shopify allows up to 70 characters in the page title but suggests keeping it to 60 or fewer so search engines do not shorten it.
 
 ### How Much Should a Small Business Actually Spend on Marketing?
 
