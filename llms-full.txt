@@ -3282,9 +3282,94 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (135)
+## Blog posts (136)
 
 Index: https://marieglowstudio.com/blog/
+
+### How to Get More Google Reviews for Your Small Business
+
+URL: https://marieglowstudio.com/blog/how-to-get-more-google-reviews-for-your-small-business
+Topic: SEO and Search Visibility | Published: 2026-12-24
+
+To get more Google reviews, ask every happy customer directly, right after the work is done, and make leaving the review a single tap. Send a direct review link or show a QR code, reply to the reviews you receive, and never offer a reward in return, because Google does not allow incentives.
+
+#### Why do Google reviews matter for a small business?
+
+Google reviews matter because they appear next to your business name on Google Maps and in search results, which is often where a new customer decides whether to contact you. A salon, a contractor or a consultant is usually chosen by someone who has never met you, and reviews are the nearest thing to a word of mouth recommendation that stranger can read.
+
+Reviews are one part of a complete Google Business Profile, alongside accurate hours, services, photos and contact details. Our [Google Business Profile checklist](https://marieglowstudio.com/blog/google-business-profile-checklist) covers the rest of the profile, and this post covers the part that depends on your customers.
+
+#### When is the best time to ask for a review?
+
+The best time to ask is right after a customer has seen the result and said something good about it. A salon client who just looked in the mirror, a homeowner who just walked through a finished room and a coach whose client just reached a goal are all at their most willing moment.
+
+Waiting a week makes the request one more task on a busy person's list. Asking in the moment, in your own words, feels like a natural end to the visit instead of a marketing step.
+
+- Salon, spa or studio: ask at checkout, while the client is still in the chair or at the counter.
+
+- Contractor or home service: ask at the final walkthrough, then send the link by text before you leave the driveway.
+
+- Coach or consultant: ask at the end of a project or a milestone call, then follow up with the link in the same day's email.
+
+- Online shop: add the request to the order follow up email that goes out once the product has had time to arrive.
+
+#### How do you make leaving a review easy?
+
+You make leaving a review easy by giving customers a direct link or a QR code that opens your review box with no searching. Google's Business Profile help says you can ask customers to visit a Google link or scan a QR code, and it has a page that shows how to create each one from your profile.
+
+The fewer steps between "yes, I will" and the review box, the more people finish. A few places that work well:
+
+- A text or email with the direct link, sent while the customer is still thinking about the job.
+
+- A small printed card or counter sign with the QR code, for businesses with a physical location.
+
+- A QR code on an invoice, receipt or packing slip.
+
+- The same link in your email signature, so every message carries the request.
+
+One practical detail from Google's help page: customers must be signed in to a Google Account to leave a review, and the account does not have to be a Gmail address. It helps to say that when you ask, so a customer who is not signed in on their phone is not stopped by a login screen.
+
+#### What does Google not allow when you ask for reviews?
+
+Google does not allow you to offer anything in exchange for a review. Its help page states that offering incentives, such as free or discounted goods or services, in exchange for posting, changing or removing a review is considered fake and misleading content and is not allowed.
+
+That rule is easy to break by accident. A "leave us a review and get ten percent off" card is an incentive. So is a giveaway entry. Ask honestly, say that you read every review, and let the work speak. If you want to thank customers who respond, a plain thank you in a reply is enough.
+
+#### How should you reply to reviews?
+
+Reply to reviews with a short, specific, polite message, and do it for the positive reviews as well as the difficult ones. Google's guidance suggests being professional, being conversational instead of promotional and avoiding the same copied thank you on every review. Mention one real detail of the job instead.
+
+For a negative review, Google suggests protecting the reviewer's privacy, avoiding personal attacks, addressing the person by name and acknowledging what they said. If the situation is complicated, invite them to contact you by phone or email to sort it out privately. A calm reply is read by the next customer as much as by the reviewer, and Google's help page notes that a mix of honest positive and negative feedback often feels more trustworthy.
+
+If a review breaks Google's content policies, you can flag it for review. Disagreeing with a review is not the same as a policy violation, so flag only the ones that actually break the rules.
+
+#### What should you do about Google Q and A and the Ask button?
+
+Reviews are only one of the ways Google shows what other people think of your business. Google has been changing how questions and answers appear on Business Profiles, and our post on [what replaced Google Business Profile Q and A](https://marieglowstudio.com/blog/what-replaced-google-business-profile-q-a-and-what-to-do-about-it) explains the change and what to do about it. Treat your reviews and your profile details as the two places a customer's question is most likely to be answered.
+
+#### How often should you ask, and what is a realistic goal?
+
+Ask every customer, every time, and expect only some to respond. A steady habit is easier to keep up than a one time campaign, so build the request into your routine instead.
+
+No review count is guaranteed, and reviews on their own do not decide who ranks first for a local search. They sit alongside your profile details, your website and how consistently your business name, address and phone number appear across the web. Our guide to [local SEO for service businesses](https://marieglowstudio.com/blog/local-seo-for-service-businesses) shows how those pieces fit together.
+
+#### Where does Marie Glow Studio help with reviews and local search?
+
+The Website SEO Audit reviews your local presence, from the Google Business Profile to how consistently your business details and local keywords appear, and gives you a ranked written list of fixes. If you would rather have the work done, [SEO Foundations Setup](https://marieglowstudio.com/seo-foundations) includes Google Business Profile optimization along with the keyword map, titles, meta descriptions and schema markup for up to 10 pages. Both are described on their own pages, and neither promises a ranking.
+
+#### Frequently asked questions
+
+**Can I offer a discount in exchange for a Google review?**
+
+No. Google's Business Profile help says that offering incentives, such as free or discounted goods or services, in exchange for posting, changing or removing reviews is considered fake and misleading content.
+
+**Do customers need a Gmail account to leave a Google review?**
+
+Customers must be signed in to a Google Account to leave a review, but the account can be set up with a non Gmail email address.
+
+**Should I reply to every Google review?**
+
+Replying is a good habit. Google suggests replying to reviews and keeping each reply specific, polite and conversational instead of sending the same thank you to everyone.
 
 ### Shopify Collection Page SEO: Titles, Descriptions and Links That Help Shoppers Find You
 
