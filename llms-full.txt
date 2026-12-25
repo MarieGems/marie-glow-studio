@@ -3282,9 +3282,112 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (136)
+## Blog posts (137)
 
 Index: https://marieglowstudio.com/blog/
+
+### How to Turn One Blog Post Into a Week of Content for Pinterest, Email and Social
+
+URL: https://marieglowstudio.com/blog/how-to-turn-one-blog-post-into-a-week-of-content-for-pinterest-email-and-social
+Topic: Digital Strategy | Published: 2026-12-25
+
+You can turn one blog post into a week of content by treating each section as its own idea. Pull the ideas out, make a few pins, one email and a couple of social posts from them, schedule everything, and link every piece back to the original post. One article becomes many small reasons to visit it.
+
+#### Why repurpose a blog post instead of writing something new every day?
+
+Repurposing means a small business writes one thing well and shares it in the places where different people already spend time. A blog post only reaches people who find it on search. A pin reaches people searching on Pinterest, an email reaches people who already asked to hear from you, and a social post reaches people who follow you.
+
+It also lowers the daily workload. Many small business owners do not need more ideas. They need fewer, used better, and a routine that does not start from a blank page every morning. This is the same thinking behind a good [digital strategy for a small business](https://marieglowstudio.com/blog/what-is-digital-strategy-for-small-business): decide what each channel is for, then feed all of them from one source.
+
+#### How do you find the pieces inside a blog post?
+
+Treat every H2 in the post as one standalone idea, because a well written section already answers one question on its own. A post with six headings has six possible pieces before you write anything new.
+
+Read the post once and write down, for each section:
+
+- The one question it answers.
+
+- The one sentence that answers it.
+
+- Any list, step order or checklist inside it, since those are the easiest to turn into a pin or a carousel.
+
+- One detail you could show instead of tell, such as a before and after, a photo or a finished example.
+
+That list is your content bank for the week. Nothing in it is new. It is the post, cut into pieces.
+
+#### How do you turn a blog post into Pinterest pins?
+
+You turn a blog post into pins by making several different pin images that all link to the same post URL. A fresh pin is simply an image Pinterest has not seen before, and it is allowed to point at a URL you have already published. That is how one article can support many pins.
+
+The guidance on repurposing for Pinterest is thin compared with email and social, so it helps to be specific. Change the parts a searcher actually sees:
+
+- The image. Use a different photo, a different layout or a different crop for each pin, not the same graphic resized.
+
+- The headline on the pin. Lead each pin with a different question or benefit from a different section of the post.
+
+- The title and description. Write each one around a different search phrase a person might type, in natural sentences.
+
+- The board. Save the pin to the board where that topic belongs, not every board you have.
+
+Our post on [fresh pins versus reused images](https://marieglowstudio.com/blog/fresh-pins-vs-reused-images-why-pinterest-rewards-newness) explains why new images matter, and the [Pinterest content calendar](https://marieglowstudio.com/blog/pinterest-content-calendar) guide shows how to space pins out so they do not all land on the same day.
+
+#### How do you turn a blog post into an email?
+
+You turn a blog post into an email by compressing it to its single best idea and linking back to the full post. An email is not a copy of the article. It is a short note that gives one useful takeaway and a reason to read more.
+
+A simple shape works: a subject line that names the question, two or three short paragraphs with the answer in the first one, and one clear link. If a section of the post is a short list, paste the list into the email and send readers to the post for the explanation. Our guide on [how Pinterest and email marketing work together](https://marieglowstudio.com/blog/pinterest-and-email-marketing) covers how the two channels support each other.
+
+#### How do you turn a blog post into social posts?
+
+You turn a blog post into social posts by taking one idea per post and ending each with a pointer to the full article. One post can share a single tip, another can ask the question the section answers, and a third can show the finished checklist as an image.
+
+Write each social post in the voice you use on that platform. A caption that sounds like a paragraph pasted from a blog is easy to scroll past. Keep the link in the place the platform allows, whether that is the post itself, a bio link or a comment.
+
+#### What does a sample week look like?
+
+A sample week spreads the pieces across five days so no single day feels heavy. This is an example you can adjust, not a rule, and it works for a product shop or a service business alike.
+
+One blog post, one example week
+
+| Day | Piece | Where it goes |
+
+| Monday | The full blog post goes live | Your website |
+
+| Tuesday | Email with the single best idea and a link | Your email list |
+
+| Wednesday | First pin, built on the first section | Pinterest |
+
+| Thursday | Social post sharing one tip from the post | The platform your customers use |
+
+| Friday | Second pin, built on a different section, plus a question post | Pinterest and social |
+
+Pins keep working after the week ends, so the pin pieces do not need to be one off events. Add one or two new pins for the same post in later weeks, each with a different image and description.
+
+#### How do you keep the workflow from taking over your week?
+
+Keep it small by following the same three steps every time: extract, produce, schedule. Extract the ideas in one sitting, produce all the pieces in one batch, and schedule them so that nothing needs a daily decision. Doing each step in a block is faster than doing a little of everything every day.
+
+Then look at what actually happened. Check which piece sent readers to the post and which did not, and repeat what worked. [How to measure small business marketing](https://marieglowstudio.com/blog/how-to-measure-small-business-marketing) explains what to look at without drowning in numbers, and [where to start with small business marketing](https://marieglowstudio.com/blog/where-to-start-with-small-business-marketing) is a good read if you are still choosing channels.
+
+Nothing here promises traffic or sales. Results depend on your topic, your audience and how consistently you keep going.
+
+#### Where does Marie Glow Studio help?
+
+Deciding which channel gets which piece is a strategy question. The [Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap) is a paid planning offer that lays out the path a customer takes between your site, search, Pinterest and email, and ends in a written 90 day plan. It is where you decide which channel gets which piece. If the pin side is what you would rather hand off, the [Monthly Pinterest Management](https://marieglowstudio.com/pinterest-management) service covers the pin design, the titles and descriptions, the scheduling and a monthly performance summary.
+
+#### Frequently asked questions
+
+**How many pins can one blog post support?**
+
+There is no fixed number. Each pin should use a different image and a different title and description, and each should link to the same post. Add them over several weeks instead of all at once.
+
+**Should the email contain the whole blog post?**
+
+No. Send the single best idea from the post, in two or three short paragraphs, and link to the full article for the rest.
+
+**Do I need a different version of the post for each channel?**
+
+You need a different piece for each channel, not a different post. Each piece takes one idea from the post and is written in the style that fits where it will appear.
 
 ### How to Get More Google Reviews for Your Small Business
 
