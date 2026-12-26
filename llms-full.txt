@@ -3282,9 +3282,96 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (137)
+## Blog posts (138)
 
 Index: https://marieglowstudio.com/blog/
+
+### What to Put on Your About Page So Visitors Trust You
+
+URL: https://marieglowstudio.com/blog/what-to-put-on-your-about-page-so-visitors-trust-you
+Topic: Shopify and Web Design | Published: 2026-12-26
+
+A small business about page should show who is behind the business, who you help, why you do the work and how to get in touch. First time visitors often open it to decide whether you are real, so lead with a plain statement, real photos and one clear next step.
+
+#### Why do visitors read the About page before they buy?
+
+Visitors read the About page because it is the one page that answers a question the product or service page cannot: can I trust the person behind this? A stranger who finds you through a search or a pin cannot see your shop or your workshop. The About page is the nearest thing to a handshake.
+
+This is true for a shop and for a service business, though the stakes differ. Someone buying a mug from an unknown seller wants to know a real person will ship it. Someone hiring a contractor, a stylist or a consultant is letting you into their home, hair or business, so the page has to do more. Our post on [how to build brand trust online](https://marieglowstudio.com/blog/how-to-build-brand-trust-online) covers the wider picture, and the About page is where much of it shows up.
+
+#### What should the first screen of an About page say?
+
+The first screen should say, in one or two sentences, what you do, who you do it for and where you are. It should not begin with the year the business started or a long mission statement.
+
+Compare two openings. "Founded with a passion for excellence" tells a visitor nothing. "We design and build websites for small product and service businesses from Wichita, Kansas" tells them whether they are in the right place. Marie Glow Studio's own [About page](https://marieglowstudio.com/about) opens by saying plainly that it is one studio run by one person, which is the kind of direct statement a first time visitor can take in at a glance.
+
+#### Which story should you tell?
+
+Tell the part of your story that explains why you do this work and why you are the right person for the visitor's problem. It does not have to be your life history. One true, specific reason beats five paragraphs of background.
+
+- Why you started. A real moment or need that led to the business, in a few sentences.
+
+- What you care about in the work. The standard you hold yourself to, stated plainly and without hype.
+
+- Who it is for. Name the kind of customer or client you serve best, so the right visitors recognise themselves.
+
+Only say things that are true and that you could stand behind in a conversation. If something cannot be backed up, leave it out. Invented claims erode the very trust the page exists to build.
+
+#### Why do real photos matter more than anything else on the page?
+
+Real photos matter because they prove a person exists. A photo of you, your team, your workspace or your process shows a visitor who they would be dealing with, which stock images cannot do.
+
+You do not need a professional shoot. A clear, well lit photo of you at work, taken on a phone in daylight, usually does more than a polished image of strangers. Put your name next to it. If you run the business alone, say so, because for many visitors that is a reason to choose you.
+
+#### What proof belongs on an About page?
+
+Proof means anything a visitor can check or see for themselves. Choose the few items that are real and relevant, and skip the rest.
+
+- Reviews or short testimonials from real customers, used with their permission.
+
+- Examples of finished work, linked to your portfolio or product pages.
+
+- Credentials, licenses or memberships that are real and current, especially for trades and regulated services.
+
+- A plain description of how you work, such as the steps from first contact to finished job.
+
+Keep the proof close to the story, not buried in a footer. A claim followed immediately by something that supports it is easier to believe.
+
+#### How should an About page end?
+
+An About page should end with one clear next step, placed where a convinced visitor does not have to hunt for it. That might be a link to your services, a contact form, a booking link or a button to browse the shop.
+
+Make contact easy as well. Add an email address, a form or a phone number, and a note on how soon you usually reply if you can promise it. People who have just decided to trust you should not hit a dead end. The same principle applies on every page of a site, and [what a service business website needs](https://marieglowstudio.com/blog/what-a-service-business-website-needs) lists the other pages that should carry it.
+
+#### What mistakes should you avoid?
+
+The mistakes to avoid are the ones that make a page about the business instead of the visitor. Three come up most often.
+
+- Writing only about yourself, with no mention of the customer's problem.
+
+- Using vague phrases such as "quality service" with nothing to back them.
+
+- Leaving the page unchanged for years, so the photos, team or services no longer match the business.
+
+If you want a quick sense of the other places a site loses visitors, [website mistakes that hurt conversions](https://marieglowstudio.com/blog/website-mistakes-that-hurt-conversions) is a useful companion, and [small business website essentials](https://marieglowstudio.com/blog/small-business-website-essentials) lists the pages every site needs.
+
+#### Where does Marie Glow Studio help?
+
+The About page is part of the site, so it is built together with the rest of the pages. The [Website Starter](https://marieglowstudio.com/website-starter) is a single page site built around your own brand and photos, with a contact section and social links, and it suits a shop or a service business. If you want a fuller site, the [web design and development service](https://marieglowstudio.com/web-design) shows the options. The copy and photos for your About page stay your own words and your own images.
+
+#### Frequently asked questions
+
+**What is the most important thing on a small business About page?**
+
+A plain statement of who you help and what you do, supported by real photos of the people behind the business. Together they answer the visitor's first question: is this a real business I can trust?
+
+**Should a service business About page look different from a shop About page?**
+
+The structure is the same, but a service business should lean harder on proof of real work, credentials where they apply and a clear way to ask a question, since the visitor is trusting you with their home, time or business.
+
+**Do I need professional photos for my About page?**
+
+No. A clear, well lit photo of you or your work, taken in daylight, is enough. A real photo of the person behind the business matters more than a polished image.
 
 ### How to Turn One Blog Post Into a Week of Content for Pinterest, Email and Social
 
