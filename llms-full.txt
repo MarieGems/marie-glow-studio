@@ -3282,9 +3282,68 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (138)
+## Blog posts (139)
 
 Index: https://marieglowstudio.com/blog/
+
+### Internal Linking for a Small Business Blog: What Actually Helps
+
+URL: https://marieglowstudio.com/blog/internal-linking-for-a-small-business-blog-what-actually-helps
+Topic: SEO and Search Visibility | Published: 2026-12-27
+
+Internal linking means connecting your own blog posts to each other, and to the right offer pages, so search engines and readers can find the rest of your site. For a small business blog, a few purposeful links per post work better than linking everything to everything.
+
+#### What does internal linking actually do for a small business blog?
+
+Internal linking gives search engines a path to crawl from one page to the next, and gives a reader a reason to stay on your site instead of leaving after one post. A link from an older, already-indexed post to a newer one helps that newer page get found faster. A link from a popular post to a quieter one can send it some of that attention. None of this forces a page to rank. A post still has to answer a real question before a link can help it, but once it does, the right links around it make that easier to find.
+
+#### How many internal links should one blog post actually have?
+
+There is no fixed number, but a purposeful post usually points to two or three other posts on the same topic, plus one offer or service page it is naturally connected to. Linking every post to every other post on the site, just to hit a number, spreads the value so thin that none of the links carry much weight. A shop blog writing about packaging ideas gains more from linking to its other packaging and branding posts than from linking to an unrelated post about email signup forms, even though both live on the same site. The same is true for a service business blog: a post about pricing a first consultation gains more from linking to a post about what to expect at that consultation than from linking to something unrelated just because the slot is open.
+
+#### What is a pillar page, and does a small blog need one?
+
+A pillar page is a broad overview of one topic that links out to a group of narrower posts on that same topic, which then link back to it. This blog already has a simple version of that structure: each post lives inside a topic hub, such as SEO and Search Visibility or Digital Strategy, and the hub page lists every post inside it. A full standalone pillar page is worth building once a topic has enough posts to need its own map. Before then, a hub page and a few honest cross-links between related posts do the same job without the extra page to maintain.
+
+#### What makes anchor text work, instead of hurting it?
+
+Descriptive anchor text, the clickable words in a link, tells a reader and a search engine what the next page covers before anyone clicks it. "See how to set up a Google Business Profile" says more than "click here" or "learn more," both of which say nothing about the destination on their own. This matters the same way for a product shop linking to a packaging guide and a service business, a salon or a contractor, linking from a blog post to its own booking or quote page. The words in the link are doing real work, not just filling space on the page.
+
+#### Should every post link to every other post on the site?
+
+No. Link posts on the same topic to each other, not every post to every other post. A post about writing blog content that ranks on Google reasonably links to a post about schema markup, since both sit inside the same SEO topic and a reader of one is a likely reader of the other. That same post gains little from linking to an unrelated post about a seasonal marketing calendar just because a link slot is open. A reader who clicks a link expects the next page to matter to what they were just reading, and a search engine reads that same connection as a signal of what the page is actually about. A post that explains how one blog post can also feed [a week of Pinterest, email and social content](https://marieglowstudio.com/blog/how-to-turn-one-blog-post-into-a-week-of-content-for-pinterest-email-and-social) is a fair exception: it sits in a neighboring hub, but it directly extends what this post is about.
+
+#### What is a simple way to audit a blog's own internal links?
+
+A short audit works without any special tool:
+
+- List each published post and note which other posts it already links to.
+
+- Group the posts by topic. The hub categories on this blog already do most of this grouping.
+
+- Add one or two links between posts in the same topic group, using anchor text that names the destination instead of "click here" or "read more."
+
+- Link to a service or offer page only on the posts where it is genuinely the next step, not on every post in that hub.
+
+- Remove a link entirely if the only reason it exists is to raise the link count on the page.
+
+That short list is close to what the [SEO Foundations Setup](https://marieglowstudio.com/seo-foundations) actually checks and fixes for up to 10 pages: a keyword map, titles and meta descriptions, schema markup, Search Console and Bing Webmaster Tools setup, a sitemap, internal linking and Google Business Profile optimization. None of it guarantees a specific ranking. It gives search engines and AI assistants a clearer structure to read, which is the part a small business actually controls.
+
+A blog that already covers related ground, like [this blog's own guide to writing a post that ranks on Google](https://marieglowstudio.com/blog/how-to-write-a-blog-post-that-actually-ranks-on-google) or [what schema markup is and does](https://marieglowstudio.com/blog/what-is-schema-markup), is the easiest place to start: open a few recent posts and add one or two honest, descriptive links between them before writing anything new.
+
+#### Frequently asked questions
+
+**What counts as an internal link on a small business blog?**
+
+Any link from one page on your own site to another page on your own site, such as one blog post linking to another post or to a service page, as opposed to a link out to someone else's website.
+
+**Does a small business blog need a dedicated pillar page?**
+
+Not usually at a small scale. A hub or category page that lists every post on a topic does most of the same job as a pillar page until that topic has enough posts to need its own standalone overview.
+
+**Should I repeat the same internal link more than once in a post?**
+
+Generally no. One clear, descriptive link to a given page is usually enough in a single post. Repeating the same link several times adds clutter without adding any real value for the reader.
 
 ### What to Put on Your About Page So Visitors Trust You
 
