@@ -519,7 +519,7 @@ document.addEventListener('partials:loaded', function(){
     if (isDark) return;   // dark sections keep their cream and gold headings
     var pick = lightSet[li++ % lightSet.length];
     [].forEach.call(hs, function(h){
-      if (h.closest('.blog-body') || h.querySelector('.gl-hl')) return;
+      if (h.closest('.blog-body,.blog-card') || h.querySelector('.gl-hl')) return;
       var sp = document.createElement('span');
       sp.className = 'gl-hl';
       sp.setAttribute('data-hl', pick);
