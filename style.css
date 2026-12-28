@@ -3440,7 +3440,7 @@ body main .price-amt{font-family:"Playfair Display",serif;font-size:1.35rem;colo
 body main .ed-founder-photo img{border-radius:18px;box-shadow:var(--slab);}
 /* testimonials: plum wall, ramps in and out */
 body main #testimonials{padding-top:clamp(170px,17vw,240px);padding-bottom:clamp(190px,19vw,260px);background:var(--grid),linear-gradient(180deg,var(--lav) 0,var(--pl2) 150px,var(--pl0) 42%,var(--pl1) calc(100% - 180px),var(--lav) 100%);}
-body main .mg-review{border-radius:18px;box-shadow:var(--slab);}
+body main .mg-review{border-radius:18px;box-shadow:var(--slab);background:#FBF6FE;}
 /* faq: slabs */
 body main .faq-list{display:grid;gap:14px;}
 body main .faq-item{border-radius:16px;border-bottom:0;box-shadow:var(--slabs);}
