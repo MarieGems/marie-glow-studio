@@ -3282,9 +3282,92 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (139)
+## Blog posts (140)
 
 Index: https://marieglowstudio.com/blog/
+
+### A Seasonal Marketing Calendar for a Small Business: Plan the Year Before It Starts
+
+URL: https://marieglowstudio.com/blog/a-seasonal-marketing-calendar-for-a-small-business-plan-the-year-before-it-starts
+Topic: Digital Strategy | Published: 2026-12-28
+
+A seasonal marketing calendar is a 12 month plan that lists the seasons, events and slow stretches your business cares about, then works backward so each campaign starts well before the season does. Build it once, early in the year, and you stop scrambling when a busy stretch arrives.
+
+#### What goes on a seasonal marketing calendar?
+
+A seasonal marketing calendar lists twelve months down one side and a handful of plain columns across the top: what is happening, what your customers are searching for, what you will publish, and when the work has to start. It does not need to be pretty. A spreadsheet or a printed page works.
+
+- The month and the season or event that matters to your business.
+
+- What your customers are likely looking for at that point.
+
+- The one offer, page or collection you want to put in front of them.
+
+- Where it will show up: your website, Pinterest, email or your Google Business Profile.
+
+- The date the work starts, which is earlier than the date the season starts.
+
+Keep the list short. Three or four real priorities for the year will do more for you than a calendar with an idea in every cell that nobody follows.
+
+#### How far ahead should you plan seasonal marketing?
+
+Plan the whole year once, then work three to six months ahead of each season on the details. Shopify's own guide to marketing calendars notes that planning a year in advance makes sense for some businesses, especially when a campaign needs coordination with other people or suppliers. The three to six month window is a working rule of thumb, not a law, so adjust it to how long your own pages and products take to get ready.
+
+Pinterest is a good reason to start early. Pins that go up only on the day of the event can be found too late to help, which is why the [Pinterest content calendar guide](https://marieglowstudio.com/blog/pinterest-content-calendar) tells you to put seasonal work at the top of the plan. The same thinking applies to a new landing page, a gift collection or an email series: if it only goes live when the season starts, you have missed the people who were already searching.
+
+#### Which seasons count besides the big holidays?
+
+Your own busy and slow periods count more than the national calendar does. The big holidays are crowded, and every shop is talking about them at once. The quieter moments are often easier to own: a season tied to your product, a local event, a time of year when your kind of problem shows up, or the weeks right before your customers need to book.
+
+These are examples to check against your own records, not predictions:
+
+- A maker who sells gifts may have a gift season, but also a stretch when customers buy for themselves.
+
+- A salon may hear from clients ahead of weddings, school events or vacations.
+
+- A contractor's inquiries may follow the weather, with people asking about a project before the season to start it.
+
+- A coach or consultant may find that people look for help at the start of a year, a school term or a new quarter.
+
+Last year's orders, inquiries and calendar are the best starting point. If you have a Google Search Console account, the monthly Search Console check can help: Google's own documentation suggests viewing the last 16 months of data to see whether a dip or a rise repeats at the same time every year.
+
+#### How do you build the calendar in one afternoon?
+
+You can build a first version in one afternoon by working in four passes, from the biggest dates down to the smallest tasks.
+
+- Write down your known busy periods and slow periods for the past year, using orders, bookings or inquiries rather than memory.
+
+- Add the events your customers plan around, such as holidays, school dates and local happenings.
+
+- For each one, count backward three to six months and mark the date the work starts.
+
+- Under each start date, write the single page, offer or email you will prepare, and who will do it.
+
+Then look at the whole year at once. If three campaigns start in the same week, move one. A calendar that asks too much of one month is a plan you will drop by February.
+
+#### What changes for a product business and a service business?
+
+A product business plans around stock, shipping and collections, while a service business plans around how many people it can actually take on. The calendar looks the same, but the questions underneath are different.
+
+For a product business, the calendar should ask whether inventory and shipping times match the date a campaign starts, and whether the collection or product page is ready before the Pins and emails point to it. For a service business such as a salon, a contractor or a consultancy, the calendar should ask how many bookings you can handle in a busy month, whether your quote form or booking link works, and whether your Google Business Profile hours and details are up to date before people start looking.
+
+Either way, the website is the place everything lands. If the page a campaign points to is slow, unclear or hard to use on a phone, an early start does not help.
+
+#### How often should you revisit the calendar?
+
+Revisit it once a quarter, and give each campaign a few weeks before you judge it. Marketing channels move on different clocks, and a seasonal campaign is one test among many, so a single quiet season does not mean the plan failed. Write down what you published and when, then compare it with the orders or inquiries that followed. Nothing in a calendar can guarantee traffic or sales, but it does make your next year easier to learn from. For a sense of how patient to be, read about [the 60 to 90 day rule](https://marieglowstudio.com/blog/the-60-to-90-day-rule-how-long-to-give-a-marketing-channel-before-you-judge-it) for marketing channels.
+
+If you are not sure which season or channel deserves your first push, the [Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap) is built for that decision. It reviews your website, search, Pinterest and email together, finds where people drop off and hands you a written 90 day plan with the priorities in order, so you know what the calendar should hold. The [90 day roadmap guide](https://marieglowstudio.com/blog/what-a-90-day-digital-strategy-roadmap-actually-looks-like) shows what that plan looks like.
+
+#### Frequently asked questions
+
+**How far in advance should a small business plan seasonal marketing?**
+
+Plan the full year once, then start the detailed work for each season three to six months ahead. That window is a rule of thumb, so stretch or shorten it based on how long your pages, products and emails take to prepare.
+
+**Do service businesses need a seasonal marketing calendar too?**
+
+Yes. A salon, contractor, coach or consultant also has busy and slow periods. The calendar helps you decide when to promote, and it should account for how many bookings you can realistically take on.
 
 ### Internal Linking for a Small Business Blog: What Actually Helps
 
