@@ -3282,9 +3282,90 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (141)
+## Blog posts (142)
 
 Index: https://marieglowstudio.com/blog/
+
+### Google Search Console for Small Business Owners: The Two Reports to Check Monthly
+
+URL: https://marieglowstudio.com/blog/google-search-console-for-small-business-owners-the-two-reports-to-check-monthly
+Topic: SEO and Search Visibility | Published: 2026-12-30
+
+The two Google Search Console reports worth checking once a month are the Performance report, which shows how often your site appeared in Google Search and how often people clicked, and the Page indexing report, which shows whether Google has your important pages. A monthly look is enough for most small businesses.
+
+#### Which two Search Console reports should a small business owner check?
+
+Start with the Performance report and the Page indexing report, and ignore the rest until you have a reason to open them. Search Console is free, but it has a lot of screens, and most of them are built for people who work on websites all day. These two answer the questions a business owner actually has: "Are people finding me?" and "Does Google even have my pages?"
+
+If you have never opened it, Google recommends verifying your site in Search Console so you can find and diagnose technical problems. Once the site is verified, a monthly habit of fifteen minutes is plenty. Put it in your calendar next to your other monthly tasks.
+
+#### What does the Performance report show?
+
+The Performance report shows how your site did in Google Search results: how many times it appeared, how many times someone clicked, and which searches and pages those numbers came from. Google's help page lists four measures you will see at the top.
+
+- Clicks: the number of times someone clicked through to your site from Google Search.
+
+- Impressions: how many times your site appeared in search results.
+
+- CTR: the click-through rate, which is clicks divided by impressions.
+
+- Average position: the average position of the topmost result from your site.
+
+The default view covers the past three months. Under the chart, a table can group the numbers by query, page, country or device. Google also notes that results differ by time, place, device and search history, so a query listed in the report may not show your site when you search the same words yourself. Treat the report as a pattern over time, not a ranking you can check by hand.
+
+#### How do you read the Performance report without getting lost?
+
+Read it in three passes: the trend, the queries and the pages. Spend a few minutes on each and write one sentence about what you see.
+
+- The trend. Look at clicks and impressions across the chart. Are they going up, down or flat compared with last month?
+
+- The queries. Open the Queries tab. Which searches show your site? Are they the words a customer would use, or only your business name?
+
+- The pages. Open the Pages tab. Which pages get the most impressions, and which important pages barely appear?
+
+For a shop, the pages tab shows whether collection and product pages are appearing or only the home page. For a service business, the queries tab shows whether people find you for the service and the place, such as a salon or contractor searching with a town name. The post on [near me searches and local SEO](https://marieglowstudio.com/blog/what-near-me-searches-mean-for-your-local-seo) explains why those location words matter.
+
+A quick tip on dates: if you change the date range to the last 16 months, Google's own traffic-drop guide says you can check whether a dip happens at the same time every year, which is often seasonal. That makes the report much less alarming in January or August.
+
+#### What does the Page indexing report show?
+
+The Page indexing report shows how many pages Google has crawled and indexed on your site, and why some pages are not indexed. A page that is not indexed cannot appear in search results, so this is where you confirm that your important pages are actually in Google.
+
+Google's help page offers two reassuring points. First, most sites have at least a few pages that are not indexed, and that is fine when there is a good reason, such as a page blocked on purpose, a duplicate page or a deleted page. Second, you should not expect every URL on your site to be indexed. What matters is that your key pages, such as the home page, your main services or collections and your contact page, are in the indexed group.
+
+If an important page is missing, use the URL Inspection tool on that page and read the reason Google gives. A new site or page can take about a week to be crawled and indexed, so wait a few days before you worry. Our guide on [why your website might not be on Google](https://marieglowstudio.com/blog/why-your-website-is-not-on-google) covers the common causes.
+
+#### What should you look for each month?
+
+Look for changes, not for perfection. A short checklist keeps the habit from growing into a chore.
+
+- Did clicks and impressions rise, fall or stay flat compared with last month?
+
+- Is there a query that matches a service or product you want to be known for?
+
+- Is any key page missing from the indexed group in the Page indexing report?
+
+- Did anything on your site change last month that could explain a shift, such as a redesign or a renamed page?
+
+Write the answers in one running note, with the date. After a few months you will have a record you can compare with your orders or inquiries, which pairs well with the thinking in [how to measure small business marketing](https://marieglowstudio.com/blog/how-to-measure-small-business-marketing). Be careful with conclusions: search data can show you a pattern, but it cannot promise a ranking or a sale.
+
+#### Where do AI features show up in Search Console?
+
+Google says that sites appearing in AI features such as AI Overviews and AI Mode are included in the overall search traffic reported in the Performance report, under the Web search type. You do not need a special report to start. If you want to understand how those features work for a small site, the guide to AI Overviews and your small business website goes through what Google says.
+
+#### What if Search Console is not set up yet?
+
+If you have not verified your site, do that first, since Google recommends verification so you can find and diagnose technical problems. SEO Foundations Setup covers Google Search Console and Bing Webmaster Tools setup as part of a one time package for up to 10 pages, alongside the keyword map, schema markup, sitemap and Google Business Profile work. It makes no ranking promises. You can read the details on the [SEO Foundations Setup page](https://marieglowstudio.com/seo-foundations).
+
+#### Frequently asked questions
+
+**How often should a small business check Google Search Console?**
+
+Once a month is enough for most small businesses. Check the Performance report for the trend in clicks and impressions, then check the Page indexing report to confirm your important pages are in Google.
+
+**Is Google Search Console free?**
+
+Yes, Search Console is a free Google tool. Google recommends verifying your site in it so you can find and diagnose technical problems.
 
 ### Is a Shopify Store a Website? How a Store Differs From a Regular Business Site
 
