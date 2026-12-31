@@ -3282,9 +3282,84 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (142)
+## Blog posts (143)
 
 Index: https://marieglowstudio.com/blog/
+
+### Marketing a Product Business vs a Service Business: What Changes and What Stays the Same
+
+URL: https://marieglowstudio.com/blog/marketing-a-product-business-vs-a-service-business-what-changes-and-what-stays-the-same
+Topic: Digital Strategy | Published: 2026-12-31
+
+Marketing a product business and marketing a service business share the same foundation: know who you are talking to, give them one clear next step and measure what happens. What changes is what the customer can see before they buy. A product can be shown, while a service is invisible until it is delivered, so service marketing leans on proof.
+
+#### What stays the same when you market a product or a service?
+
+Four things stay the same whether you ship a candle or fix a roof: a clear customer, a clear offer, a website that works and a habit of checking results. The channels and the wording change, but the logic underneath does not.
+
+- A specific customer. "Everyone" is not an audience. Describe the one person you most want to reach.
+
+- A plain offer. A visitor should understand what you sell and what it does for them in a few seconds.
+
+- A website that does its job. It is where every channel sends people, so it has to load, read well on a phone and make the next step obvious.
+
+- A measuring habit. Write down what you did and what followed, then give each channel enough time before you judge it.
+
+If you are not sure where to begin on any of this, [where to start with small business marketing](https://marieglowstudio.com/blog/where-to-start-with-small-business-marketing) walks through choosing a first channel.
+
+#### How does marketing a service differ from marketing a product?
+
+A service has to be explained and proven, because the customer cannot see it or try it first. Shopify's guide to [service marketing](https://www.shopify.com/blog/service-marketing) puts it this way: your product is invisible, customers cannot try it before they buy, and they cannot return it if they are unhappy. Product marketing, by contrast, is built around an actual item that you can photograph, describe and show.
+
+That guide points to a few things service businesses lean on. It says to put your track record of delivering outcomes front and center, and gives examples: a hair salon posting before and after photos, a consulting firm publishing case studies and a massage therapist publishing client testimonials. It also says that word of mouth is essential for service businesses, because they sell something intangible, which makes referrals a major source of new customers. And it cautions against promising an outcome, since no result is guaranteed.
+
+The same holds in your own marketing. Whatever you sell, avoid promising results you cannot control, and show real work instead.
+
+#### How do the two compare side by side?
+
+The table below puts the differences in one place. Shopify's service marketing guide and the studio's own web design and SEO audit pages are the basis for this comparison. Plenty of businesses sit somewhere in the middle.
+
+Product business and service business marketing compared
+
+| Question | Product business | Service business |
+
+| What is being sold? | An actual item you can show | An invisible service that cannot be tried first |
+
+| What builds confidence? | The actual product, which you can show | Track record, before and after photos, testimonials and referrals |
+
+| Which searches matter? | Searches that end in a purchase | Searches that end in a call or a booking, including local and near me searches |
+
+| Where does the website lead? | A Shopify store with checkout | A booking tool, quote form or phone number |
+
+| Which marketing mix is used? | Four Ps: place, promotion, product and price | Seven Ps, adding people, processes and physical evidence |
+
+#### Which channels fit which kind of business?
+
+Both kinds of business can use every channel, but the first stop can differ. Shops use Pinterest for searches like gift ideas and seasonal products, and our [Pinterest marketing page](https://marieglowstudio.com/pinterest-marketing) explains how that works for product brands. A service business can use Pinterest too, with before and after images or answers to common questions, and the guide on [Pinterest for service based businesses](https://marieglowstudio.com/blog/does-pinterest-even-work-for-service-based-businesses) shows what to pin.
+
+A service business that serves people nearby also has local search to work on. The [local SEO guide for service businesses](https://marieglowstudio.com/blog/local-seo-for-service-businesses) covers the basics, and the [Google Business Profile checklist](https://marieglowstudio.com/blog/google-business-profile-checklist) walks through the profile fields. Asking happy clients for referrals fits here too, since Shopify's guide calls word of mouth essential for service businesses.
+
+#### What should the website do for each?
+
+A product website should make buying easy, and a service website should make asking easy. For a shop, that means clear product pages, collections that match how people browse and a checkout without surprises. For a service business, it means a plain description of the service, proof of real work, your service area and one obvious way to get in touch.
+
+This is how Marie Glow Studio builds. Shopify is the platform for an online store, while a service business gets a custom-coded site that links to the booking tool, quote form or phone line it already uses. Our guide on [what a service business website needs](https://marieglowstudio.com/blog/what-a-service-business-website-needs) lists the pieces, and the [ecommerce customer journey](https://marieglowstudio.com/blog/the-ecommerce-customer-journey-mapping-it-for-a-product-based-business) post does the same for shops. If your business does both, selling products and taking bookings, tell the studio at the start. Most hybrid businesses still lead with one path, usually checkout or booking, and the site is built around whichever earns the most.
+
+#### How do you work out which side your business leans toward?
+
+Ask where your customers hesitate. If they hesitate over whether the item is right, you have a product question and need better photos, descriptions and reviews. If they hesitate over whether you are the right person, you have a trust question and need proof, a clearer process and an easy first conversation. A [service business customer journey](https://marieglowstudio.com/blog/customer-journey-for-service-businesses) shows where those moments usually happen.
+
+If you would like help deciding where to focus first, the [Digital Strategy Roadmap](https://marieglowstudio.com/digital-strategy-roadmap) is a written plan for exactly that call. It covers a map of how customers move across your website, search, Pinterest, email and tools, where they drop off today and a 90 day plan with priorities. It fits both product and service businesses.
+
+#### Frequently asked questions
+
+**Is marketing a service business different from marketing a product business?**
+
+Yes, in what the customer can see before buying. A product can be shown, while a service is invisible until it is delivered, so service marketing leans on track record, before and after photos, testimonials and referrals. The foundation, a clear customer, offer, website and measuring habit, stays the same.
+
+**Can a business market both products and services?**
+
+Yes. Most hybrid businesses lead with one path, usually checkout or booking, build the site around whichever earns the most, and add the other as a secondary link.
 
 ### Google Search Console for Small Business Owners: The Two Reports to Check Monthly
 
