@@ -3282,9 +3282,76 @@ Every message is read personally. No forms into the void.
 
 ---
 
-## Blog posts (143)
+## Blog posts (144)
 
 Index: https://marieglowstudio.com/blog/
+
+### AI Overviews and Your Small Business Website: What Google Actually Says to Do
+
+URL: https://marieglowstudio.com/blog/ai-overviews-and-your-small-business-website-what-google-actually-says-to-do
+Topic: SEO and Search Visibility | Published: 2027-01-01
+
+Google says there are no additional requirements and no special optimizations for its AI features, including AI Overviews and AI Mode. For a small business website, that means the work is ordinary SEO: pages that are indexed, easy to read and genuinely useful. Nobody can promise that a page will be shown in an AI Overview.
+
+#### What does Google actually say to do about AI Overviews?
+
+Google's documentation on AI features and your website, now folded into its guide to optimizing for generative AI features, says the best practices for SEO remain relevant, and that nothing extra is required to be considered for AI Overviews or AI Mode. The guide adds detail: these features are rooted in Google's core ranking and quality systems, so the basics still carry the weight.
+
+That is good news if you were worried you had missed a new checklist. It is also a reason to be careful with anyone selling a secret method, because Google's own guidance does not describe one. If a company promises you a place in AI answers, treat the promise as unsupported.
+
+#### What makes a page eligible to appear in an AI Overview?
+
+A page is eligible when it is indexed and eligible to be shown in Google Search with a snippet. Google's AI features page states that there are no additional technical requirements beyond that. Its newer guide adds one more condition: a site must be included in Search generative AI features in Search Console to be eligible for display in those features. Being eligible is not the same as being chosen, and Google also says that meeting every requirement does not guarantee a page will be crawled, indexed or served.
+
+So the first practical check is whether your important pages are indexed at all. The Page indexing report in Search Console shows this, and the guide to [the two Search Console reports to check monthly](https://marieglowstudio.com/blog/google-search-console-for-small-business-owners-the-two-reports-to-check-monthly) explains how to read it. Google's guide also covers basics such as letting Googlebot crawl your pages, linking to your content from other pages on your own site, and keeping important information in text rather than only in images.
+
+#### What kind of content does Google say matters most?
+
+Google's guide says that unique, compelling and useful content will likely influence your presence in generative AI search in the long run more than any other suggestion it makes. It describes "non-commodity" content as content with a viewpoint or first-hand experience that goes beyond common knowledge, compared with generic summaries that could come from anyone.
+
+For a small business, that is where you have a real advantage, because you know things a general article does not. These are examples of the idea, not claims about any real business:
+
+- A shop owner can explain how she chooses materials for a product, what customers ask before they buy and what usually goes wrong.
+
+- A contractor can explain what he looks at first on a job, which questions help a homeowner compare quotes and what a realistic timeline depends on.
+
+- A coach can describe how a first session works and what she needs from a client to make it useful.
+
+The test Google suggests is simple: would a visitor find the page satisfying? Write for that visitor, and the page is also easier for a search system to use.
+
+#### Do you need llms.txt, special schema or chopped up content?
+
+No. Google says Search does not use extra files made for AI, such as llms.txt, or special markup or Markdown versions of your pages, so you can skip creating them for Google, AI features included. It also says there is no special schema.org structured data you must add, and no requirement to break your content into tiny pieces.
+
+That does not make these things useless everywhere. Structured data can still help with eligibility for rich results and helps machines understand a page, so Google says it is fine to keep using it as part of regular SEO. Our plain English guides to [schema markup](https://marieglowstudio.com/blog/what-is-schema-markup) and [llms.txt](https://marieglowstudio.com/blog/what-is-llms-txt) explain what each one does and does not do. Just do not expect either one to earn you an AI placement.
+
+#### What about local businesses and online shops?
+
+Keep your business details accurate where Google gets them. Google's guidance says AI responses can include information about local businesses and products, and it points to Google Business Profile and Merchant Center as places to keep that information up to date. For a salon or contractor, that means your hours, address, phone number, services and photos. For a shop, it means current product information. The [Google Business Profile checklist](https://marieglowstudio.com/blog/google-business-profile-checklist) walks through the fields that matter.
+
+#### How can you see how your site is doing?
+
+Use Search Console. Google says visits from AI features are counted inside your ordinary search numbers, in the Performance report under the Web search type, so you do not need a separate tool to begin. Bing also offers an AI Performance report in Bing Webmaster Tools, which was in public preview as of December 2026. Use these as a way to watch trends, not as a score.
+
+#### Should you pay for AEO or GEO help?
+
+Be careful, and read Google's own advice first. Answer engine optimization and generative engine optimization are terms people use for work aimed at AI search, and Google says that from its perspective, optimizing for generative AI search is optimizing for the search experience, so it is still SEO. Google also warns that creating separate pages for every possible variation of a question, mainly to manipulate AI responses, goes against its spam policies. Our guide to [SEO, AEO and GEO](https://marieglowstudio.com/blog/seo-vs-aeo-vs-geo) sorts out the terms.
+
+If you want a clear picture of where your own site stands, the [Website SEO Audit](https://marieglowstudio.com/website-seo-audit) checks the technical, on-page, local and AI-search basics, then gives you a written, prioritized fix list. It is a review, not a ranking promise, and it is built around the plain steps above.
+
+#### Frequently asked questions
+
+**Do I need special optimization for Google AI Overviews?**
+
+No. Google says there are no additional requirements and no other special optimizations for AI Overviews or AI Mode. Pages need to be indexed and eligible to appear in Google Search with a snippet, and the newer Google guide adds that a site must be included in Search generative AI features in Search Console to be eligible for display. The usual SEO basics still apply.
+
+**Do I need llms.txt or special schema to appear in AI Overviews?**
+
+No. Google says you do not need new machine readable files, AI text files or special markup, and there is no special schema.org structured data to add. Structured data can still help with rich results as part of regular SEO.
+
+**Can anyone guarantee my business will appear in an AI Overview?**
+
+No. Google says that meeting all requirements does not guarantee a page will be crawled, indexed or served, so anyone promising a placement in AI answers is promising more than Google does.
 
 ### Marketing a Product Business vs a Service Business: What Changes and What Stays the Same
 
